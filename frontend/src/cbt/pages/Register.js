@@ -38,6 +38,10 @@ const Register = () => {
 const [showConfirmPassword, setShowConfirmPassword] = useState(false);
 
   const { register } = useAuth();
+  const continueAsGuest = () => {
+  localStorage.setItem("guestMode", "true");
+  navigate("/cbt/dashboard");
+};
 // const handleFormSubmit = async (values) => {
 //   console.log("Submitting registration form with values:", values);
 //   setLoading(true);
@@ -126,190 +130,145 @@ const [showConfirmPassword, setShowConfirmPassword] = useState(false);
     setLoading(false);
   }
 };
-
   return (
-  <>
-    <ToastContainer position="top-center" />
+    <>
+      <ToastContainer position="top-center" />
 
-    <div className="register-page">
+      <div className="register-page">
+        {/* TOP BAR */}
+        <div className="register-topbar">
+          <div className="topbar-left">
+            <span className="back-arrow">←</span>
+            <span className="app-title">Edu Pro Solution Desktop</span>
+          </div>
 
-      {/* TOP BAR */}
-      <div className="register-topbar">
-        <div className="topbar-left">
-          <span className="back-arrow">←</span>
-          <span className="app-title">Edu Pro Solution Desktop</span>
+          <div className="auth-toggle">
+            <button className="active">Sign Up</button>
+            <button onClick={() => navigate("/cbt/login")}>Sign In</button>
+          </div>
         </div>
 
-        <div className="auth-toggle">
-          <button className="active">Sign Up</button>
-          <button onClick={() => navigate("/cbt/login")}>Sign In</button>
+        {/* MAIN CONTENT */}
+        <div className="register-content">
+          {/* LEFT TEXT */}
+          <div className="register-left">
+            <h1>Create a new account</h1>
+            <p>Your first time? lets get you started</p>
+          </div>
+
+          {/* RIGHT FORM */}
+          <div className="register-right">
+            {/* GUEST OPTION, ABOVE THE FORM */}
+            <div className="guest-option">
+              <button
+                type="button"
+                className="guest-btn"
+                onClick={continueAsGuest}
+              >
+                Continue without logging in
+              </button>
+            </div>
+
+            <Formik
+              initialValues={initialValues}
+              validationSchema={validationSchema}
+              onSubmit={handleFormSubmit}
+            >
+              {({
+                values,
+                handleChange,
+                handleBlur,
+                handleSubmit,
+              }) => (
+                <form onSubmit={handleSubmit} className="register-form">
+                  <div className="form-group">
+                    <label>Firstname</label>
+                    <input
+                      type="text"
+                      name="fullname"
+                      value={values.fullname}
+                      onChange={handleChange}
+                      onBlur={handleBlur}
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label>Surname</label>
+                    <input
+                      type="text"
+                      name="username"
+                      value={values.username}
+                      onChange={handleChange}
+                      onBlur={handleBlur}
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label>Email</label>
+                    <input
+                      type="email"
+                      name="email"
+                      value={values.email}
+                      onChange={handleChange}
+                      onBlur={handleBlur}
+                    />
+                  </div>
+
+                  <div className="form-group">
+                    <label>Phone number</label>
+                    <input
+                      type="text"
+                      name="phone"
+                      value={values.phone}
+                      onChange={handleChange}
+                      onBlur={handleBlur}
+                    />
+                  </div>
+
+                  <div className="form-group password-group">
+                    <label>Password</label>
+                    <div className="password-input-wrapper">
+                      <input
+                        type={showPassword ? "text" : "password"}
+                        name="password"
+                        value={values.password}
+                        onChange={handleChange}
+                        onBlur={handleBlur}
+                      />
+                      <i
+                        className={`fa ${showPassword ? "fa-eye-slash" : "fa-eye"}`}
+                        onClick={() => setShowPassword(!showPassword)}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="form-group password-group">
+                    <label>Confirm Password</label>
+                    <div className="password-input-wrapper">
+                      <input
+                        type={showConfirmPassword ? "text" : "password"}
+                        name="confirmPassword"
+                      />
+                      <i
+                        className={`fa ${showConfirmPassword ? "fa-eye-slash" : "fa-eye"}`}
+                        onClick={() => setShowConfirmPassword(!showConfirmPassword)}
+                      />
+                    </div>
+                  </div>
+
+                  <div className="submit-row">
+                    <button type="submit" disabled={loading}>
+                      {loading ? "Submitting..." : "Submit"}
+                    </button>
+                  </div>
+                </form>
+              )}
+            </Formik>
+          </div>
         </div>
       </div>
-
-      {/* MAIN CONTENT */}
-      <div className="register-content">
-
-        {/* LEFT TEXT */}
-        <div className="register-left">
-          <h1>Create a new account</h1>
-          <p>Your first time? lets get you started</p>
-        </div>
-
-        {/* RIGHT FORM */}
-        <div className="register-right">
-        <Formik
-  initialValues={initialValues}
-  validationSchema={validationSchema}
-  onSubmit={handleFormSubmit}
->
-  {({
-    values,
-    errors,
-    touched,
-    handleChange,
-    handleBlur,
-    handleSubmit,
-  }) => (
-    <form onSubmit={handleSubmit} className="register-form">
-
-      <div className="form-group">
-        <label>Firstname</label>
-        <input
-          type="text"
-          name="fullname"
-          value={values.fullname}
-          onChange={(e) => {
-            console.log("Typing in fullname:", e.target.value);
-            handleChange(e);
-          }}
-          onBlur={(e) => {
-            console.log("Blurred fullname:", e.target.value);
-            handleBlur(e);
-          }}
-        />
-      </div>
-
-      <div className="form-group">
-        <label>Surname</label>
-        <input
-          type="text"
-          name="username"
-          value={values.username}
-          onChange={(e) => {
-            console.log("Typing in username:", e.target.value);
-            handleChange(e);
-          }}
-          onBlur={(e) => {
-            console.log("Blurred username:", e.target.value);
-            handleBlur(e);
-          }}
-        />
-      </div>
-
-      <div className="form-group">
-        <label>Email</label>
-        <input
-          type="email"
-          name="email"
-          value={values.email}
-          onChange={(e) => {
-            console.log("Typing in email:", e.target.value);
-            handleChange(e);
-          }}
-          onBlur={(e) => {
-            console.log("Blurred email:", e.target.value);
-            handleBlur(e);
-          }}
-        />
-      </div>
-
-      <div className="form-group">
-        <label>Phone number</label>
-        <input
-          type="text"
-          name="phone"
-          value={values.phone}
-          onChange={(e) => {
-            console.log("Typing in phone:", e.target.value);
-            handleChange(e);
-          }}
-          onBlur={(e) => {
-            console.log("Blurred phone:", e.target.value);
-            handleBlur(e);
-          }}
-        />
-      </div>
-
-     <div className="form-group password-group">
-  <label>Password</label>
-
-  <div className="password-input-wrapper">
-    <input
-      type={showPassword ? "text" : "password"}
-      name="password"
-      value={values.password}
-      onChange={(e) => {
-        console.log("Typing in password:", e.target.value);
-        handleChange(e);
-      }}
-      onBlur={(e) => {
-        console.log("Blurred password:", e.target.value);
-        handleBlur(e);
-      }}
-    />
-
-    <i
-      className={`fa ${showPassword ? "fa-eye-slash" : "fa-eye"}`}
-      onClick={() => setShowPassword(!showPassword)}
-    />
-  </div>
-</div>
-
-
-   <div className="form-group password-group">
-  <label>Confirm Password</label>
-
-  <div className="password-input-wrapper">
-    <input
-      type={showConfirmPassword ? "text" : "password"}
-      name="confirmPassword"
-      onChange={(e) =>
-        console.log("Typing in confirm password:", e.target.value)
-      }
-      onBlur={(e) =>
-        console.log("Blurred confirm password:", e.target.value)
-      }
-    />
-
-    <i
-      className={`fa ${showConfirmPassword ? "fa-eye-slash" : "fa-eye"}`}
-      onClick={() => setShowConfirmPassword(!showConfirmPassword)}
-    />
-  </div>
-</div>
-
-
-      <div className="submit-row">
-        <button
-          type="submit"
-          disabled={loading}
-          onClick={() => console.log("Submit button clicked")}
-        >
-          {loading ? "Submitting..." : "Submit"}
-        </button>
-      </div>
-
-    </form>
-  )}
-</Formik>
-
-        </div>
-
-      </div>
-    </div>
-  </>
-);
-
+    </>
+  );
 };
 
 export default Register;

@@ -203,3 +203,7 @@ gap: 10px;
   cursor: pointer;
   margin-top: 10px;
 }
+
+.guest-option {
+  margin-bottom: 30px;
+}
