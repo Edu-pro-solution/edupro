@@ -21,7 +21,7 @@ const Ask = () => {
             <div className="onboarding-progress-fill3"></div>
           </div>
 
-          <a href="/register" className="practice-button" style={{color: "white"}}> 
+          <a href="/cbt/register" className="practice-button" style={{color: "white"}}> 
             Get Started
           </a>
         </div>

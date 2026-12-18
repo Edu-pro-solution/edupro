@@ -19,7 +19,7 @@ const Practice = () => {
             <div className="onboarding-progress-fill"></div>
           </div>
 
-          <a href="/recommendation" className="practice-button" style={{color: "white"}}>
+          <a href="/cbt/recommendation" className="practice-button" style={{color: "white"}}>
             Get Started
           </a>
         </div>

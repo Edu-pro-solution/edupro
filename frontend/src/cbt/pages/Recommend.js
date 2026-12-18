@@ -19,7 +19,7 @@ const Recommend = () => {
             <div className="onboarding-progress-fill2"></div>
           </div>
 
-          <a href="/ask" className="practice-button" style={{color: "white"}}>
+          <a href="/cbt/ask" className="practice-button" style={{color: "white"}}>
             Continue
           </a>
         </div>

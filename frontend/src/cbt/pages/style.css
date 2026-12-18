@@ -7,6 +7,30 @@
   opacity: 0.8;
   border: 2px solid #3d93ff;
 } */
+ .hero-content .skip-btn {
+  position: static;
+  display: block;
+  margin: 16px auto 0;
+  padding: 8px 12px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: inherit;
+  text-decoration: underline;
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+.hero-content .skip-btn:hover {
+  opacity: 1;
+}
+
+.hero-content .skip-btn:focus-visible {
+  outline: 2px solid #ffc107;
+  outline-offset: 2px;
+}
 .drop::before {
   content: "";
   position: absolute;
