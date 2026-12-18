@@ -65,10 +65,8 @@ const handleFormSubmit = async (values) => {
   setLoading(true);
   try {
     const loggedInUser = await login(values.email, values.password);
-
-    // ✅ update context state
-    loginUser(loggedInUser);
-
+loginUser(loggedInUser);
+localStorage.removeItem("guestMode");
     toast.success("Login successful!");
     navigate("/cbt/dashboard");
   } catch (e) {
@@ -76,7 +74,10 @@ const handleFormSubmit = async (values) => {
     setLoading(false);
   }
 };
-
+const continueAsGuest = () => {
+  localStorage.setItem("guestMode", "true");
+  navigate("/cbt/dashboard");
+};
    return (
    <>
      <ToastContainer position="top-center" />
@@ -166,7 +167,15 @@ const handleFormSubmit = async (values) => {
                      {loading ? "Submitting..." : "Submit"}
                    </button>
                  </div>
- 
+ <div className="submit-row">
+  <button
+    type="button"
+    className="guest-btn"
+    onClick={continueAsGuest}
+  >
+    Continue without logging in
+  </button>
+</div>
                </form>
              )}
            </Formik>

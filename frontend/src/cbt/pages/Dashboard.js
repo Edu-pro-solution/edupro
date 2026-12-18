@@ -117,7 +117,7 @@ useEffect(() => {
 }, []);
   const handleLogout = () => {
     logout();
-    navigate("/login");
+    navigate("/cbt/login");
   };
 
 

@@ -194,3 +194,12 @@ gap: 10px;
 .password-input-wrapper i:hover {
   color: #042954;
 }
+.guest-btn {
+  background: none;
+  border: 1px solid #042954;
+  color: #042954;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}

@@ -1,4 +1,4 @@
-import { Route, Routes, Navigate } from "react-router-dom";
+import { Route, Routes, Navigate, useLocation } from "react-router-dom";
 import { useContext } from "react";
 import About from "./pages/About";
 import AdminDashboard from "./pages/AdminDashboard";
@@ -32,59 +32,75 @@ import StudyMat from "./pages/StudyMat";
 import { AuthContext, AuthProvider } from "./contexts/AuthContext";
 import { SidebarProvider } from "./pages/SidebarProvider";
 
-const CbtRoutes = () => {
+// Reads the guest flag and login state on every render, including after navigation
+const useCanAccess = () => {
   const { user } = useContext(AuthContext);
-
-  return (
-    <Routes>
-      <Route
-        index
-        element={user ? <Navigate to="/cbt/dashboard" replace /> : <Home />}
-      />
-      <Route
-        path="home"
-        element={user ? <Navigate to="/cbt/dashboard" replace /> : <Home />}
-      />
-      <Route
-        path="dashboard"
-        element={user ? <Dashboard /> : <Navigate to="/cbt/home" replace />}
-      />
-
-      <Route path="recommendation" element={<Recommend />} />
-      <Route path="ask" element={<Ask />} />
-      <Route path="study" element={<Study />} />
-      <Route path="study-material" element={<StudyMat />} />
-      <Route path="practice" element={<Practice />} />
-      <Route path="practice-exam" element={<PracticeExam />} />
-      <Route path="practice-for-utme" element={<All />} />
-      <Route path="dashboards" element={<AdminDashboard />} />
-      <Route path="notification" element={<Notification />} />
-      <Route path="all-notification" element={<AllNoti />} />
-      <Route path="result-history" element={<ResultHistory />} />
-      <Route path="result-history-breakdown" element={<BreakHistory />} />
-      <Route path="performance-history" element={<PerHistory />} />
-      <Route path="history" element={<History />} />
-      <Route path="start-test" element={<Start />} />
-      <Route path="start-exam" element={<Exam />} />
-      <Route path="question" element={<Question />} />
-      <Route path="topic" element={<Topic />} />
-      <Route path="activate" element={<Activate />} />
-      <Route path="payment" element={<Payment />} />
-
-      <Route path="about" element={<About />} />
-      <Route path="service" element={<Services />} />
-      <Route path="download" element={<Download />} />
-      <Route path="pricing" element={<Pricing />} />
-      <Route path="contact" element={<Contact />} />
-
-      <Route path="login" element={<Login />} />
-      <Route path="register" element={<Register />} />
-
-      {/* Unknown /cbt/... paths go to the CBT home page */}
-      <Route path="*" element={<Navigate to="/cbt/home" replace />} />
-    </Routes>
-  );
+  return !!user || localStorage.getItem("guestMode") === "true";
 };
+
+// Wraps protected pages. useLocation makes it re-check on each navigation.
+const RequireAccess = ({ children }) => {
+  const canAccess = useCanAccess();
+  useLocation(); // subscribes this component to route changes
+
+  return canAccess ? children : <Navigate to="/cbt/home" replace />;
+};
+
+// Sends signed-in or guest users from Home straight to the dashboard
+const HomeOrRedirect = () => {
+  const canAccess = useCanAccess();
+  useLocation();
+
+  return canAccess ? <Navigate to="/cbt/dashboard" replace /> : <Home />;
+};
+
+const CbtRoutes = () => (
+  <Routes>
+    <Route index element={<HomeOrRedirect />} />
+    <Route path="home" element={<HomeOrRedirect />} />
+    <Route
+      path="dashboard"
+      element={
+        <RequireAccess>
+          <Dashboard />
+        </RequireAccess>
+      }
+    />
+
+    <Route path="recommendation" element={<Recommend />} />
+    <Route path="ask" element={<Ask />} />
+    <Route path="study" element={<Study />} />
+    <Route path="study-material" element={<StudyMat />} />
+    <Route path="practice" element={<Practice />} />
+    <Route path="practice-exam" element={<PracticeExam />} />
+    <Route path="practice-for-utme" element={<All />} />
+    <Route path="dashboards" element={<AdminDashboard />} />
+    <Route path="notification" element={<Notification />} />
+    <Route path="all-notification" element={<AllNoti />} />
+    <Route path="result-history" element={<ResultHistory />} />
+    <Route path="result-history-breakdown" element={<BreakHistory />} />
+    <Route path="performance-history" element={<PerHistory />} />
+    <Route path="history" element={<History />} />
+    <Route path="start-test" element={<Start />} />
+    <Route path="start-exam" element={<Exam />} />
+    <Route path="question" element={<Question />} />
+    <Route path="topic" element={<Topic />} />
+    <Route path="activate" element={<Activate />} />
+    <Route path="payment" element={<Payment />} />
+
+    <Route path="about" element={<About />} />
+    <Route path="service" element={<Services />} />
+    <Route path="download" element={<Download />} />
+    <Route path="pricing" element={<Pricing />} />
+    <Route path="contact" element={<Contact />} />
+
+    <Route path="login" element={<Login />} />
+    <Route path="register" element={<Register />} />
+
+    {/* Unknown /cbt/... paths go to the CBT home page */}
+    <Route path="*" element={<Navigate to="/cbt/home" replace />} />
+  </Routes>
+);
 
 const CbtApp = () => (
   <AuthProvider>
