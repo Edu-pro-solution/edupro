@@ -13,7 +13,7 @@ import Innovate from "./pages/Innovate";
 import PageTitleSetter from "./pages/PageTitleSetter";
 import Pin from "./pages/Pin";
 import Mobile from "./pages/Mobile";
-
+import CbtApp from "./cbt/CbtApp";
 const App = () => {
   return (
     <HelmetProvider>
@@ -30,6 +30,7 @@ const App = () => {
           <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/bootcamp" element={<Innovate />} />
+          <Route path="/cbt/*" element={<CbtApp />} />
         </Routes>
       </BrowserRouter>
     </HelmetProvider>

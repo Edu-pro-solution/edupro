@@ -1,66 +1,96 @@
-import React, { useEffect, useState } from "react";
+import { useState } from "react";
+import { Link } from "react-router-dom";
 
+const NAV_COLOR = "#042954";
+const navLinks = [
+  { to: "/", label: "Home" },
+  { to: "/about", label: "About" },
+  { to: "/services", label: "Services" },
+  { to: "/download", label: "Download" },
+  { to: "/contact", label: "Contact" },
+];
 const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <>
       <header>
-        <div class="header-area header_space header-transparent header-sticky">
-          <div class="sasup-header-4">
-            <div class="container">
-              <div class="row align-items-center">
-                <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-4">
-                  <div class="sasup-logo mr-35 d-inline-block">
-                    <a href="/" class="logo-1">
+        <div className="header-sticky">
+          <div className="header-main">
+            <div className="container">
+              <div className="row align-items-center">
+                <div className="col-xxl-9 col-xl-9 col-lg-9 d-flex align-items-center col-md-6 col-sm-4 col-6">
+                  <div className="sasup-logo mr-35 d-inline-block">
+                    <Link to="/">
                       <img
-                        src="assets/img/logo/eduwhite.png"
-                        alt="image not found"
+                        src="/assets/img/logo/edu.PNG"
+                        className="logo-1"
+                        alt="Edu Pro logo"
+                        style={{ width: "100px", height: "25px" }}
                       />
-                    </a>
-                    <a href="/" class="logo-2">
+                    </Link>
+                    <Link to="/">
                       <img
-                        src="assets/img/logo/edu.PNG"
-                        alt="image not found"
+                        src="/assets/img/logo/edu.PNG"
+                        className="logo-2"
+                        alt="Edu Pro logo"
+                        style={{ width: "100px", height: "25px" }}
                       />
-                    </a>
+                    </Link>
                   </div>
-                </div>
-                <div class="col-xxl-7 col-xl-7 col-lg-7 d-none d-lg-inline-block">
-                  <div class="sasup-header-nav-4 sasup-header">
+
+                  <div className="sasup-header d-none d-lg-inline-block">
                     <nav id="mobile-menu">
                       <ul>
                         <li>
-                          <a href="/">Home</a>
+                          <Link to="/" style={{ color: NAV_COLOR }}>Home</Link>
                         </li>
                         <li>
-                          <a href="/about">About</a>
+                          <Link to="/about" style={{ color: NAV_COLOR }}>About</Link>
                         </li>
                         <li>
-                          <a href="/services">Services</a>
+                          <Link to="/services" style={{ color: NAV_COLOR }}>Services</Link>
                         </li>
                         <li>
-                          <a href="/download">Download</a>
+                          <Link to="/download" style={{ color: NAV_COLOR }}>Download</Link>
                         </li>
                         <li>
-                          <a href="/pricing">Pricing</a>
-                        </li>
-                        <li>
-                          <a href="/contact">Contact</a>
+                          <Link to="/contact" style={{ color: NAV_COLOR }}>Contact</Link>
                         </li>
                       </ul>
                     </nav>
                   </div>
                 </div>
-                <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-6 col-8">
-                  <div class="sasup-header-action-btn">
-                    <a href="/login" class="sasup-transparent-btn">
-                      <i class="fal fa-user"></i>Log in
-                    </a>
 
-                    <div class="mobile-bar-control mobile-bar-control-white d-inline-block d-lg-none">
-                      <div class="line"></div>
-                      <div class="line"></div>
-                      <div class="line"></div>
-                    </div>
+                <div className="col-xxl-3 col-xl-3 col-lg-4 col-md-8 col-sm-8 col-6">
+                  <div className="sasup-header-action-btn">
+                    <span
+                      className="sasup-transparent-btn sasup-transparent-btn-2"
+                      style={{ color: NAV_COLOR }}
+                    >
+                      +234 703 841 2640
+                    </span>
+
+                    <Link
+                      to="/login"
+                      className="sasup-theme-btn sasup-broder-btn-space-3 ml-25 d-none d-sm-block"
+                      style={{ color: NAV_COLOR, backgroundColor: "#ffc107" }}
+                    >
+                      Login
+                    </Link>
+
+                    <button
+                      type="button"
+                      className="mobile-bar-control d-inline-block d-lg-none"
+                      aria-label="Open menu"
+                      aria-expanded={menuOpen}
+                      onClick={() => setMenuOpen(true)}
+                      style={{ background: "none", border: "none", padding: 0 }}
+                    >
+                      <div className="line" style={{ backgroundColor: NAV_COLOR }} />
+                      <div className="line" style={{ backgroundColor: NAV_COLOR }} />
+                      <div className="line" style={{ backgroundColor: NAV_COLOR }} />
+                    </button>
                   </div>
                 </div>
               </div>
@@ -69,32 +99,60 @@ const Header = () => {
         </div>
       </header>
 
-      <div class="responsive-sidebar d-block d-lg-none">
-        <div class="responsive-sidebar-inner">
-          <div class="logo mb-30">
-            <div class="row">
-              <div class="col-6">
-                <img src="assets/img/logo/eduwhite.png" alt="image not found" />
+          {/* Mobile sidebar */}
+      <div
+        className={`responsive-sidebar d-block d-lg-none ${
+          menuOpen ? "responsive-sidebar-visible" : ""
+        }`}
+      >
+        <div className="responsive-sidebar-inner">
+          <div className="logo mb-30">
+            <div className="row">
+              <div className="col-6">
+                <img src="/assets/img/logo/edu.PNG" alt="Edu Pro logo" />
               </div>
-              <div class="col-6">
-                <div class="text-end">
-                  <button class="responsive-sidebar-close">
-                    <i class="fal fa-times"></i>
+              <div className="col-6">
+                <div className="text-end">
+                  <button
+                    type="button"
+                    className="responsive-sidebar-close"
+                    aria-label="Close menu"
+                    onClick={() => setMenuOpen(false)}
+                  >
+                    <i className="fal fa-times" />
                   </button>
                 </div>
               </div>
             </div>
           </div>
-          <div class="resposive-sidebar-menu mb-50">
-            <div class="mobile-menu"></div>
+
+          <div className="resposive-sidebar-menu mb-50">
+            <nav className="mean-nav">
+              <ul>
+                {navLinks.map((link) => (
+                  <li key={link.to}>
+                    <Link
+                      to={link.to}
+                      style={{ color: NAV_COLOR }}
+                      onClick={() => setMenuOpen(false)}
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
-          <div class="responsive-sidebar-actions">
-            <a
-              href="/login"
-              class="sasup-border-btn d-block sasup-broder-btn-space-3 ms-0 text-center mb-2"
+
+          <div className="responsive-sidebar-actions">
+            <Link
+              to="/login"
+              className="sasup-border-btn d-block sasup-broder-btn-space-3 ms-0 text-center mb-2"
+              style={{ color: NAV_COLOR }}
+              onClick={() => setMenuOpen(false)}
             >
-              login
-            </a>
+              Login
+            </Link>
           </div>
         </div>
       </div>
