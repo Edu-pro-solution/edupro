@@ -153,6 +153,39 @@ const Download = () => {
                   </div>
                 </div>
               </div>
+
+              <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".8s">
+  <div class="single-feature-2 mb-55">
+    <div class="feature-icon-2">
+      <img src="assets/img/service/window.png" alt="Windows app" />
+    </div>
+    <div class="feature-content-2">
+      <h4 class="feature-content-title-2">
+        <a style={{ color: "#042954" }}>Download JAMB CBT for Windows</a>
+      </h4>
+      <p class="feature-content-desc-2" style={{ color: "#042954" }}>
+        <a
+          href="https://drive.google.com/uc?export=download&id=18Tlb5E-EYBb1oXB2BO5OHlXRMlVhEgDp&confirm=t"
+        >
+          <button
+            style={{
+              backgroundColor: "#042954",
+              padding: "15px",
+              border: "none",
+              color: "white",
+              margin: "auto",
+              paddingRight: "100px",
+              paddingLeft: "100px",
+              borderRadius: "20px",
+            }}
+          >
+            Download
+          </button>
+        </a>
+      </p>
+    </div>
+  </div>
+</div>
               <div
                 class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 wow fadeInUp"
                 data-wow-delay=".6s"
