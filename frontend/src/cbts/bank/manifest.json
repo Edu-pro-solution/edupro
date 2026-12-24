@@ -1,0 +1,868 @@
+{
+  "subjects": [
+    {
+      "name": "Accounts",
+      "files": [
+        "Accounts.json"
+      ],
+      "size": 1389,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001",
+        "2000",
+        "1999",
+        "1998",
+        "1995"
+      ],
+      "topics": [
+        "Accounts of Not-For-Profit-Making Organizations",
+        "Bank Transactions and Reconciliation Statements",
+        "Branch Accounts",
+        "Cashbook",
+        "Cashbook ",
+        "Control Accounts and Self-balancing Ledgers",
+        "Departmental Accounts",
+        "Ethics in Accounting",
+        "Incomplete Records and Single Entry",
+        "Information Technology in Accounting",
+        "Introduction to Company Accounts",
+        "Joint Venture Accounts",
+        "Manufacturing Accounts",
+        "Nature and Significance of Accounting",
+        "Partnership Accounts",
+        "Principles of Double Entry",
+        "Public Sector Accounting",
+        "Stock Valuation",
+        "The Final Accounts of a Sole Trader"
+      ]
+    },
+    {
+      "name": "Agriculture",
+      "files": [
+        "Agriculture.json"
+      ],
+      "size": 100,
+      "years": [
+        "2015",
+        "2013"
+      ],
+      "topics": [
+        "Agricultural Economics and Extension",
+        "Agricultural Technology",
+        "Agronomy",
+        "Animal Production",
+        "General Agriculture"
+      ]
+    },
+    {
+      "name": "Arabic",
+      "files": [
+        "Arabic.json"
+      ],
+      "size": 50,
+      "years": [
+        "2019"
+      ],
+      "topics": [
+        "Composition",
+        "Comprehension",
+        "Grammar",
+        "Vocabulary"
+      ]
+    },
+    {
+      "name": "Biology",
+      "files": [
+        "Biology.json"
+      ],
+      "size": 1450,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001",
+        "2000",
+        "1999",
+        "1998",
+        "1997",
+        "1995"
+      ],
+      "topics": [
+        "Biology",
+        "Ecology",
+        "Evolution",
+        "Form and Functions",
+        "Heredity and Variations",
+        "Variety of Organisms"
+      ]
+    },
+    {
+      "name": "CRK",
+      "files": [
+        "CRK.json"
+      ],
+      "size": 1190,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Themes from Creation to the Division of the Kingdom",
+        "Themes from selected Epistles",
+        "Themes from the Division of the Kingdom to the Return from Exile and the Prophets",
+        "Themes from the four Gospels and Acts of the Apostles"
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "files": [
+        "Chemistry.json"
+      ],
+      "size": 1186,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Acids, Bases and Salts",
+        "Acids, Bases and Salts ",
+        "Air",
+        "Atomic Structure and Bonding",
+        "Atomic Structure and Bonding ",
+        "Chemical Combination",
+        "Chemical Combination ",
+        "Chemical Equilibra",
+        "Chemistry and Industry",
+        "Electrolysis",
+        "Electrolysis ",
+        "Energy Changes",
+        "Energy Changes ",
+        "Environmental Pollution",
+        "Kinetic Theory of Matter and Gas Laws",
+        "Kinetic Theory of Matter and Gas Laws ",
+        "Metals and their compounds",
+        "Non-metals and their compounds",
+        "Non-metals and their compounds ",
+        "Organic Compounds",
+        "Oxidation and Reduction",
+        "Oxidation and Reduction ",
+        "Rates of Chemical Reaction",
+        "Separation of Mixtures and Purification of Chemical Substances",
+        "Separation of Mixtures and Purification of Chemical Substances ",
+        "Solubility",
+        "Water",
+        "Water ",
+        "metals and their compounds"
+      ]
+    },
+    {
+      "name": "Commerce",
+      "files": [
+        "Commerce.json"
+      ],
+      "size": 1440,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001",
+        "2000",
+        "1999",
+        "1998",
+        "1997",
+        "1995"
+      ],
+      "topics": [
+        "Aids-to-trade",
+        "Business Environment and Social Responsibility",
+        "Business Environment and Social Responsibility ",
+        "Business Units",
+        "Commerce",
+        "Elements of Business Management",
+        "Elements of Business Management ",
+        "Elements of Marketing",
+        "Elements of Marketing ",
+        "Financing Business",
+        "Information and Communication Technology",
+        "Legal Aspects of Business",
+        "Legal Aspects of Business ",
+        "Money",
+        "Occupation",
+        "Production",
+        "Purchase and Sale of Goods",
+        "Purchase and Sale of Goods ",
+        "Stock Exchange",
+        "Stock Exchange ",
+        "Trade",
+        "Trade Associations"
+      ]
+    },
+    {
+      "name": "Economics",
+      "files": [
+        "Economics.json"
+      ],
+      "size": 1438,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001",
+        "2000",
+        "1999",
+        "1998",
+        "1997",
+        "1995"
+      ],
+      "topics": [
+        "Agriculture in Nigeria",
+        "Agriculture in Nigeria ",
+        "Business Organizations",
+        "Economic Growth and Development",
+        "Economic Systems",
+        "Economic Systems ",
+        "Economics as a science",
+        "Economics as a science ",
+        "Factors of Production and their Theories",
+        "Factors of Production and their Theories ",
+        "Finance and Financial Institutions",
+        "Industry and Industrialization",
+        "Industry and Industrialization ",
+        "International Economic Organizations",
+        "International Trade",
+        "International Trade ",
+        "Market Structures",
+        "Methods and Tools of Economic Analysis",
+        "Methods and Tools of Economic Analysis ",
+        "Money and Inflation",
+        "National Income",
+        "Natural Resources and the Nigerian Economy",
+        "Natural Resources and the Nigerian Economy ",
+        "Population",
+        "Production",
+        "Public Finance",
+        "The Theory of Consumer Behaviour",
+        "The Theory of Consumer Behaviour ",
+        "The Theory of Costs and Revenue",
+        "The Theory of Costs and Revenue ",
+        "The Theory of Demand",
+        "The Theory of Demand ",
+        "The Theory of Price Determination",
+        "The Theory of Price Determination ",
+        "The Theory of Production",
+        "The Theory of Production ",
+        "The Theory of Supply",
+        "The Theory of Supply "
+      ]
+    },
+    {
+      "name": "English",
+      "files": [
+        "English.json"
+      ],
+      "size": 2316,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Comprehension/Summary",
+        "Lexis and Structure",
+        "Oral Forms",
+        "Oral Forms "
+      ]
+    },
+    {
+      "name": "Fine Arts",
+      "files": [
+        "Fine Arts.json"
+      ],
+      "size": 50,
+      "years": [
+        "2010"
+      ],
+      "topics": [
+        "Art Appreciation",
+        "Art Appreciation ",
+        "Artistic Skills, Techniques and Processes",
+        "Artistic Skills, Techniques and Processes ",
+        "Classification of Art and Elements and Principles of Design",
+        "Historical Dimensions of Art",
+        "Historical Dimensions of Art "
+      ]
+    },
+    {
+      "name": "French",
+      "files": [
+        "French.json"
+      ],
+      "size": 100,
+      "years": [
+        "2011",
+        "2010"
+      ],
+      "topics": [
+        "Culture and Civilization",
+        "Culture and Civilization ",
+        "Principles Governing the Structure and Use of Written French",
+        "Principles Governing the Structure and Use of Written French ",
+        "Workings of French sounds",
+        "Written Comprehension in French"
+      ]
+    },
+    {
+      "name": "Geography",
+      "files": [
+        "Geography.json"
+      ],
+      "size": 290,
+      "years": [
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014"
+      ],
+      "topics": [
+        "Human Geography",
+        "Physical Geography",
+        "Physical Geography ",
+        "Practical Geography",
+        "Practical Geography ",
+        "Regional Geography"
+      ]
+    },
+    {
+      "name": "Government",
+      "files": [
+        "Government.json"
+      ],
+      "size": 1138,
+      "years": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Elements of Government",
+        "Elements of Government ",
+        "Foreign Policy and Nigeria’s Relations with The International Community",
+        "Foreign Policy and Nigeria’s Relations with The International Community ",
+        "International Organizations",
+        "International Organizations ",
+        "Political Development in Nigeria",
+        "Political Development in Nigeria "
+      ]
+    },
+    {
+      "name": "Hausa",
+      "files": [
+        "Hausa.json"
+      ],
+      "size": 99,
+      "years": [
+        "2011",
+        "2010"
+      ],
+      "topics": [
+        "Adabi",
+        "Al’adu",
+        "Harshe"
+      ]
+    },
+    {
+      "name": "History",
+      "files": [
+        "History.json"
+      ],
+      "size": 200,
+      "years": [
+        "2012",
+        "2010",
+        "2008",
+        "2002"
+      ],
+      "topics": [
+        "Eastern and Southern Africa",
+        "Imperialism, Colonialism and Problems of Nation-building In Africa",
+        "Nigeria 1900 – 1960",
+        "Nigeria since Independence",
+        "The Nigeria Area 1800 – 1900",
+        "The Nigeria Area Up To 1800",
+        "West and North Africa"
+      ]
+    },
+    {
+      "name": "Home Economics",
+      "files": [
+        "Home Economics.json"
+      ],
+      "size": 100,
+      "years": [
+        "2012",
+        "2010"
+      ],
+      "topics": [
+        "Clothing & Textile",
+        "Foods & Nutrition",
+        "Home Economics Education",
+        "Home Management"
+      ]
+    },
+    {
+      "name": "IRK",
+      "files": [
+        "IRK.json"
+      ],
+      "size": 200,
+      "years": [
+        "2011",
+        "2008",
+        "2003",
+        "2002"
+      ],
+      "topics": [
+        "Islamic History and Civilization",
+        "Islamic History and Civilization ",
+        "Tawhid and Fiqh",
+        "The Qur’an and Hadith"
+      ]
+    },
+    {
+      "name": "Igbo",
+      "files": [
+        "Igbo.json"
+      ],
+      "size": 99,
+      "years": [
+        "2011",
+        "2010"
+      ],
+      "topics": [
+        "Customs and Institutions",
+        "Language",
+        "Literature"
+      ]
+    },
+    {
+      "name": "Literature in English",
+      "files": [
+        "Literature in English.json"
+      ],
+      "size": 1183,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Drama",
+        "General Literary Principles",
+        "General Literary Principles ",
+        "Literary Appreciation",
+        "Poetry",
+        "Prose"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "files": [
+        "Mathematics.json"
+      ],
+      "size": 1189,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "Algebra",
+        "Calculus",
+        "Geometry/Trigonometry",
+        "Number and Numeration",
+        "Statistics"
+      ]
+    },
+    {
+      "name": "Music",
+      "files": [
+        "Music.json"
+      ],
+      "size": 50,
+      "years": [
+        "2018"
+      ],
+      "topics": [
+        "Comparative Music Studies",
+        "Elementary Harmony",
+        "History and Literature of African Music",
+        "History and Literature of Western Music",
+        "Rudiments of Music"
+      ]
+    },
+    {
+      "name": "Physics",
+      "files": [
+        "Physics.json"
+      ],
+      "size": 1189,
+      "years": [
+        "2024",
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013",
+        "2012",
+        "2011",
+        "2010",
+        "2009",
+        "2008",
+        "2007",
+        "2006",
+        "2005",
+        "2004",
+        "2003",
+        "2002",
+        "2001"
+      ],
+      "topics": [
+        "50m",
+        "Capacitors",
+        "Change of State",
+        "Characteristics of Sound Waves",
+        "Conduction of Electricity Through",
+        "Current Electricity",
+        "Dispersion of Light and Colours",
+        "Elasticity",
+        "Electric Cells",
+        "Electrical Energy and Power",
+        "Electromagnetic Induction",
+        "Electrostatics",
+        "Elementary Modern Physics",
+        "Equilibrium of Forces",
+        "Force on a Current-Carrying Conductor in a Magnetic Field",
+        "Friction",
+        "Gas Laws",
+        "Gravitational field",
+        "Heat Transfer",
+        "Introductory Electronics",
+        "Light Energy",
+        "Liquids at rest",
+        "Magnets and Magnetic Fields",
+        "Measurements and Units",
+        "Motion",
+        "Optical Instruments",
+        "Pressure",
+        "Propagation of Sound Waves",
+        "Quantity of Heat",
+        "Reflection of Light at Plane and Curved Surfaces",
+        "Refraction of Light through at Plane and Curved Surfaces",
+        "Scalars and Vectors",
+        "Simple A. C. Circuits",
+        "Simple Machines",
+        "Structure of Matter and Kinetic Theory",
+        "Temperature and its Measurement",
+        "Thermal Expansion",
+        "Vapours",
+        "Waves",
+        "Work, Energy and Power",
+        "motion"
+      ]
+    },
+    {
+      "name": "The Lekki Headmaster",
+      "files": [
+        "The Lekki Headmaster.json"
+      ],
+      "size": 120,
+      "years": [
+        "2024"
+      ],
+      "topics": [
+        "Chapter 1",
+        "Chapter 10",
+        "Chapter 11",
+        "Chapter 12",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5",
+        "Chapter 6",
+        "Chapter 7",
+        "Chapter 8",
+        "Chapter 9"
+      ]
+    },
+    {
+      "name": "The Life Changer",
+      "files": [
+        "The Life Changer.json"
+      ],
+      "size": 90,
+      "years": [
+        "2021"
+      ],
+      "topics": [
+        "Chapter Eight",
+        "Chapter Five",
+        "Chapter Four",
+        "Chapter Nine",
+        "Chapter One",
+        "Chapter Seven",
+        "Chapter Six",
+        "Chapter Three",
+        "Chapter Two",
+        "The Life Changer"
+      ]
+    },
+    {
+      "name": "Wounds to Wings",
+      "files": [
+        "Wounds to Wings.json"
+      ],
+      "size": 89,
+      "years": [],
+      "topics": [
+        "Chapter 1",
+        "Chapter 2",
+        "Chapter 3",
+        "Chapter 4",
+        "Chapter 5"
+      ]
+    },
+    {
+      "name": "Yoruba",
+      "files": [
+        "Yoruba.json"
+      ],
+      "size": 100,
+      "years": [
+        "2007",
+        "2002"
+      ],
+      "topics": [
+        "Culture",
+        "Language",
+        "Literature"
+      ]
+    }
+  ]
+}
