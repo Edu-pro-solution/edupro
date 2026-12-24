@@ -79,7 +79,8 @@ const Mobile = () => {
                       style={{ color: "#042954" }}
                     >
                       <a
-                        href="https://eduprodotng.s3.eu-north-1.amazonaws.com/eduproapp.apk"
+                        // href="https://eduprodotng.s3.eu-north-1.amazonaws.com/eduproapp.apk"
+                        href="https://drive.google.com/file/d/15K2rD1J5W5i98dOKgZqqZFUgJJ1nIRy6/view?usp=sharing"
                         download
                       >
                         <button
