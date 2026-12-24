@@ -1,0 +1,1159 @@
+{
+    "Question 1": {
+        "Options": [
+            { "Key": "A", "Value": "The hospital for a routine checkup" },
+            { "Key": "B", "Value": "The zoo to celebrate Ade’s WAEC success" },
+            { "Key": "C", "Value": "The airport to pick up a relative" },
+            { "Key": "D", "Value": "Ade’s secondary school for a prize-giving ceremony" }
+        ],
+        "Question": "Where were Ade, his father, and Uncle Deji heading when the fatal medical emergency occurred?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "In Chapter 1, Ade narrates that they embarked on a trip to the zoo on a Monday morning as his father’s special gift to celebrate his excellent WAEC grades."
+    },
+    "Question 2": {
+        "Options": [
+            { "Key": "A", "Value": "Nine ‘A’s" },
+            { "Key": "B", "Value": "Seven ‘A’s" },
+            { "Key": "C", "Value": "Eight ‘A’s" },
+            { "Key": "D", "Value": "Six ‘A’s" }
+        ],
+        "Question": "How many ‘A’s did Ade score in his West African Examinations Council (WAEC) examinations?",
+        "Answer": "C",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Ade states that he had gotten excellent grades with “eight ‘A’s out of nine subjects and the last one being a ‘B’” just as he had promised his dad."
+    },
+    "Question 3": {
+        "Options": [
+            { "Key": "A", "Value": "She administered intravenous fluids" },
+            { "Key": "B", "Value": "She performed the Heimlich maneuver (abdominal thrust)" },
+            { "Key": "C", "Value": "She connected him to an oxygen cylinder" },
+            { "Key": "D", "Value": "She injected adrenaline into his chest" }
+        ],
+        "Question": "What immediate first-aid procedure did one of the nurses perform on Ade’s father upon arrival at the hospital?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "The nurse wrapped her arms around his waist from behind with her palm above his navel to perform “a quick upthrust with quivering hands,” which is the Heimlich maneuver for choking."
+    },
+    "Question 4": {
+        "Options": [
+            { "Key": "A", "Value": "Irony" },
+            { "Key": "B", "Value": "Personification" },
+            { "Key": "C", "Value": "Hyperbole" },
+            { "Key": "D", "Value": "Euphemism" }
+        ],
+        "Question": "“…the road stretched before us, serenaded with the drone of the engine and the tyres humming along the road.” The dominant literary device in this excerpt is:",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Non-human objects (the engine and tyres) are given human musical abilities (“serenaded” and “humming”), which is personification."
+    },
+    "Question 5": {
+        "Options": [
+            { "Key": "A", "Value": "They were seatmates in the science class" },
+            { "Key": "B", "Value": "Ade paid for a doughnut Jerry had bitten into after Jerry lost his money" },
+            { "Key": "C", "Value": "Jerry defended Ade from bullies at the school canteen" },
+            { "Key": "D", "Value": "They represented their school together in a talent hunt" }
+        ],
+        "Question": "How did Ade and Jerry first become friends in secondary school?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Jerry carelessly nibbled on a doughnut at the canteen only to realize his money had fallen through a leaky pocket. Ade stepped in and paid the vendor for him."
+    },
+    "Question 6": {
+        "Options": [
+            { "Key": "A", "Value": "Global champions have richer parents" },
+            { "Key": "B", "Value": "Local champions measure success by superseding others, while global champions measure success by unleashing their own potential" },
+            { "Key": "C", "Value": "Global champions never experience failure" },
+            { "Key": "D", "Value": "Local champions work harder than global champions" }
+        ],
+        "Question": "According to Ade’s father, what is the primary difference between local champions and global champions?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade’s father explains that measuring success by the rate of friends’ failure raises “local champions,” whereas true success is measured by how much of one’s own potential is unleashed."
+    },
+    "Question 7": {
+        "Options": [
+            { "Key": "A", "Value": "She studied for longer hours" },
+            { "Key": "B", "Value": "She utilized 100% of her potential (scoring 60), whereas the other rested within her limit (scoring 65 out of 70)" },
+            { "Key": "C", "Value": "She had a better mentor" },
+            { "Key": "D", "Value": "She was naturally more intelligent" }
+        ],
+        "Question": "In Ade’s father’s comparison of two ladies with 60% and 70% potential, why did the lady with 60% potential perform better?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Utilizing all of one’s potential (60/60) pushes one’s limit, whereas scoring 65 out of 70 means the second lady did not even test the edge of her limit."
+    },
+    "Question 8": {
+        "Options": [
+            { "Key": "A", "Value": "Leonardo da Vinci" },
+            { "Key": "B", "Value": "Vincent van Gogh" },
+            { "Key": "C", "Value": "Pablo Picasso" },
+            { "Key": "D", "Value": "Michelangelo" }
+        ],
+        "Question": "Which famous artist did Ade’s father quote to illustrate the importance of being the best in one’s chosen field?",
+        "Answer": "C",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Ade’s father quoted Pablo Picasso: “My mother said to me, if you are a soldier, you will become a general… Well, I was a painter and I became Picasso.”"
+    },
+    "Question 9": {
+        "Options": [
+            { "Key": "A", "Value": "He had lost his musical instrument" },
+            { "Key": "B", "Value": "He felt pressured by people’s high expectations and felt his competitors were more experienced" },
+            { "Key": "C", "Value": "His parents forbade him from participating" },
+            { "Key": "D", "Value": "He had fallen ill a week before the event" }
+        ],
+        "Question": "What reason did Jerry give for being scared of the upcoming talent hunt competition?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Jerry mentioned that people paid for his form and bought his outfit, making him feel pressured not to disappoint them, and he felt his opponents were more experienced."
+    },
+    "Question 10": {
+        "Options": [
+            { "Key": "A", "Value": "As a burden to be avoided" },
+            { "Key": "B", "Value": "As a privilege and fuel to put in his best" },
+            { "Key": "C", "Value": "As a sign that he should withdraw early" },
+            { "Key": "D", "Value": "As an unnecessary distraction" }
+        ],
+        "Question": "How did Ade advise Jerry to view the pressure from people who believed in him?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Ade told Jerry: “Use the pressure, Jerry, put it to work because it’s a privilege. See it as a reason why you must put in your best.”"
+    },
+    "Question 11": {
+        "Options": [
+            { "Key": "A", "Value": "Wealth and poverty" },
+            { "Key": "B", "Value": "Raw strength/procrastination and steady discipline/consistency" },
+            { "Key": "C", "Value": "Intelligence and foolishness" },
+            { "Key": "D", "Value": "Pride and humility" }
+        ],
+        "Question": "In the allegory told by Ade’s father, what do the characters Agbara and Ara represent respectively?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Agbara relied on raw strength to carry five blocks at once at the last minute and failed, while Ara demonstrated daily discipline by moving one block each day."
+    },
+    "Question 12": {
+        "Options": [
+            { "Key": "A", "Value": "He had travelled out of town" },
+            { "Key": "B", "Value": "He had exhausted his strength from carrying heavy loads earlier" },
+            { "Key": "C", "Value": "The contractor disliked his attitude" },
+            { "Key": "D", "Value": "Ara refused to let him take the job" }
+        ],
+        "Question": "Why was Agbara unable to take the second contractor’s lucrative offer to move two blocks?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Because Agbara strained himself trying to carry five blocks at once, he had lost his strength when the urgent opportunity came, allowing the energetic Ara to take the job."
+    },
+    "Question 13": {
+        "Options": [
+            { "Key": "A", "Value": "He disliked women" },
+            { "Key": "B", "Value": "He regretted being too busy working during his youth to spend time with his wife, so he dedicated his time to Ade" },
+            { "Key": "C", "Value": "His wife made him swear an oath on her deathbed" },
+            { "Key": "D", "Value": "Uncle Deji advised him against it" }
+        ],
+        "Question": "Why did Ade’s father vow never to remarry after the demise of Ade’s mother?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade’s father confessed with pain that he missed spending time with his wife before her death due to hard work, so he promised never to remarry and to spend every day with Ade."
+    },
+    "Question 14": {
+        "Options": [
+            { "Key": "A", "Value": "Uncle Deji" },
+            { "Key": "B", "Value": "Ade" },
+            { "Key": "C", "Value": "Jerry" },
+            { "Key": "D", "Value": "Fredrick" }
+        ],
+        "Question": "“Man dies alone, but the good and bad consequences of his own actions might not be felt by him alone.” Who made this philosophical statement?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade said this to Jerry during their Saturday evening discussion about youth engaging in illicit acts and society’s silence toward immorality."
+    },
+    "Question 15": {
+        "Options": [
+            { "Key": "A", "Value": "A farmer who eats his seed yam" },
+            { "Key": "B", "Value": "An athlete who focuses on food rather than running and loses the medal" },
+            { "Key": "C", "Value": "A sailor without a compass" },
+            { "Key": "D", "Value": "A builder who builds on sand" }
+        ],
+        "Question": "What does Ade compare a person who focuses solely on money as motivation to?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade explains that an athlete eats food for nutrients to run, whereas one who focuses on the food itself overeats, loses the ability to run, and misses the medal."
+    },
+    "Question 16": {
+        "Options": [
+            { "Key": "A", "Value": "“Whatever the mind can conceive and believe, it can achieve.”" },
+            { "Key": "B", "Value": "“Yesterday is gone forever, make the most of today and tomorrow if you want to make up for lost time.”" },
+            { "Key": "C", "Value": "“Patience is bitter, but its fruit is sweet.”" },
+            { "Key": "D", "Value": "“Strength and growth come only through continuous effort.”" }
+        ],
+        "Question": "Which quote from Napoleon Hill did Ade’s father cite during their conversation?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Hard",
+        "Explanation": "Ade’s father quoted this exact line from Napoleon Hill to encourage Jerry not to get stuck in regret over lost preparation time."
+    },
+    "Question 17": {
+        "Options": [
+            { "Key": "A", "Value": "“Price is what you pay; value is what you get.”" },
+            { "Key": "B", "Value": "“We don’t have to be smarter than the rest, we just have to be more disciplined than the rest.”" },
+            { "Key": "C", "Value": "“Risk comes from not knowing what you’re doing.”" },
+            { "Key": "D", "Value": "“The best investment you can make is in yourself.”" }
+        ],
+        "Question": "What quote by Warren Buffett did Ade’s father use to emphasize daily consistency?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Hard",
+        "Explanation": "Ade’s father cited Warren Buffett’s quote on discipline to explain how he breaks down a one-year goal into daily achievable units."
+    },
+    "Question 18": {
+        "Options": [
+            { "Key": "A", "Value": "Late 30s" },
+            { "Key": "B", "Value": "Early 40s" },
+            { "Key": "C", "Value": "Early 50s" },
+            { "Key": "D", "Value": "Mid-60s" }
+        ],
+        "Question": "How old was Ade’s father described to be based on his physical appearance in Chapter 1?",
+        "Answer": "C",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "Ade notes that his father’s hair turning gray made it obvious he was in his “early 50s.”"
+    },
+    "Question 19": {
+        "Options": [
+            { "Key": "A", "Value": "To educate patients on first aid" },
+            { "Key": "B", "Value": "To divert relatives’ attention from the terror and tension of waiting" },
+            { "Key": "C", "Value": "To display patients’ billings" },
+            { "Key": "D", "Value": "To broadcast news updates" }
+        ],
+        "Question": "What was the primary role of the television on the adjacent wall in the hospital waiting room according to Ade?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade observed that the TV was “probably just a tool to divert our attention from the terror and tension of waiting,” though it failed to ease his anxiety."
+    },
+    "Question 20": {
+        "Options": [
+            { "Key": "A", "Value": "“Prevention is better than cure.”" },
+            { "Key": "B", "Value": "“Anyone brought into a hospital as a patient either comes to leave healthier or to die peacefully.”" },
+            { "Key": "C", "Value": "“Time heals all wounds except grief.”" },
+            { "Key": "D", "Value": "“Where there is life, there is hope.”" }
+        ],
+        "Question": "Which medical doctor’s quote did Ade recall while sitting in the hospital waiting room?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Hard",
+        "Explanation": "Ade recalled what his classmate told him his father (a medical doctor) had said about patients brought into a hospital."
+    },
+    "Question 21": {
+        "Options": [
+            { "Key": "A", "Value": "Humorous and lighthearted" },
+            { "Key": "B", "Value": "Anxious, terrifying, and somber" },
+            { "Key": "C", "Value": "Romantic and nostalgic" },
+            { "Key": "D", "Value": "Satirical and bitter" }
+        ],
+        "Question": "What is the mood at the opening of Chapter One?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "The chapter opens with Uncle Deji shouting “HE’S CHOKING, PLEASE!”, immediately establishing a mood of terror, anxiety, and impending tragedy."
+    },
+    "Question 22": {
+        "Options": [
+            { "Key": "A", "Value": "20 blocks in 5 days" },
+            { "Key": "B", "Value": "10 blocks in 10 days" },
+            { "Key": "C", "Value": "15 blocks in 7 days" },
+            { "Key": "D", "Value": "12 blocks in 12 days" }
+        ],
+        "Question": "How many blocks were Agbara and Ara tasked to move, and within what timeframe?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Easy",
+        "Explanation": "The consultant assigned them the task of moving ten blocks to a far destination within ten days."
+    },
+    "Question 23": {
+        "Options": [
+            { "Key": "A", "Value": "He spotted a teacher approaching" },
+            { "Key": "B", "Value": "Ade’s remarks about the consequences of hidden truths and greed made him uneasy" },
+            { "Key": "C", "Value": "He was feeling sleepy" },
+            { "Key": "D", "Value": "His phone was ringing loudly" }
+        ],
+        "Question": "Why did Jerry shift in his seat and avert his gaze during his conversation with Ade?",
+        "Answer": "B",
+        "Topic": "Chapter 1",
+        "Difficulty": "Medium",
+        "Explanation": "Ade’s sharp moral stance, “The truth you hide today might come back to haunt you tomorrow,” struck a nerve and made Jerry uneasy, foreshadowing Jerry’s later criminal lifestyle."
+    },
+    "Question 24": {
+        "Options": [
+            { "Key": "A", "Value": "Uncle Deji’s phone battery was low" },
+            { "Key": "B", "Value": "Ade felt that making the call would make his father’s death undeniably real" },
+            { "Key": "C", "Value": "Hospitals prohibited phone calls in the reception" },
+            { "Key": "D", "Value": "Deji was currently in surgery" }
+        ],
+        "Question": "Why did Ade try to stop Uncle Deji from calling his wife immediately after the doctor’s announcement?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade rushed to stop him from tapping the dial button, weeping, “If you do, then everything becomes true.”"
+    },
+    "Question 25": {
+        "Options": [
+            { "Key": "A", "Value": "Myocardial infarction (heart attack)" },
+            { "Key": "B", "Value": "Asphyxia due to laryngospasm-induced airway obstruction" },
+            { "Key": "C", "Value": "Cerebral hemorrhage (stroke)" },
+            { "Key": "D", "Value": "Severe hypoglycemia" }
+        ],
+        "Question": "What was the official medical cause of Ade’s father’s death according to the autopsy?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "The footnote at the end of Chapter 2 reveals the autopsy result: “Asphyxia due to laryngospasm-induced airway obstruction,” which reduced oxygen supply to his brain."
+    },
+    "Question 26": {
+        "Options": [
+            { "Key": "A", "Value": "10 minutes" },
+            { "Key": "B", "Value": "30 minutes" },
+            { "Key": "C", "Value": "1 hour" },
+            { "Key": "D", "Value": "2 hours" }
+        ],
+        "Question": "Within what timeframe did Ade’s father need immediate medical attention to survive the condition?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "The autopsy note states: “Due to lack of immediate medical attention within 30 minutes of the incident, it led to his death.”"
+    },
+    "Question 27": {
+        "Options": [
+            { "Key": "A", "Value": "Reading a medical encyclopedia" },
+            { "Key": "B", "Value": "Meeting a blind drummer at his father’s company talent hunt who lost his sight due to an undiagnosed eye illness" },
+            { "Key": "C", "Value": "Watching a documentary on eye surgery" },
+            { "Key": "D", "Value": "Suffering from temporary blindness as a child" }
+        ],
+        "Question": "What specific event deepened Ade’s passion to become an ophthalmologist?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "At a talent hunt hosted by his father’s workplace, Ade met a brilliant drummer whose assistant revealed he was blind from an eye illness that wasn’t diagnosed early."
+    },
+    "Question 28": {
+        "Options": [
+            { "Key": "A", "Value": "Medical doctor" },
+            { "Key": "B", "Value": "Secretary at a company" },
+            { "Key": "C", "Value": "Secondary school principal" },
+            { "Key": "D", "Value": "Commercial driver" }
+        ],
+        "Question": "What profession did Ade’s father hold before his death?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade mentions that the talent hunt was hosted by “the company where he worked as a secretary.”"
+    },
+    "Question 29": {
+        "Options": [
+            { "Key": "A", "Value": "Professor" },
+            { "Key": "B", "Value": "Doctor" },
+            { "Key": "C", "Value": "Chief" },
+            { "Key": "D", "Value": "My Surgeon" }
+        ],
+        "Question": "What nickname did Ade’s father affectionately use to call Ade?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade recalls his father calling him back to the dining table with, “Doctor, please come,” whenever he wanted his attention."
+    },
+    "Question 30": {
+        "Options": [
+            { "Key": "A", "Value": "He would take a bank loan" },
+            { "Key": "B", "Value": "He would sell his car and trek so Ade could achieve his dreams" },
+            { "Key": "C", "Value": "He would ask Uncle Deji for financial backing" },
+            { "Key": "D", "Value": "He would apply for a government scholarship" }
+        ],
+        "Question": "What promise did Ade’s father make regarding funding Ade’s education?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade’s father always assured him: “Instead, I will sell my car and trek for you to drive safely on the path to achieving your dreams.”"
+    },
+    "Question 31": {
+        "Options": [
+            { "Key": "A", "Value": "David was 17 and Simi was 13" },
+            { "Key": "B", "Value": "David was 15 and Simi was 11" },
+            { "Key": "C", "Value": "David was 16 and Simi was 12" },
+            { "Key": "D", "Value": "David was 14 and Simi was 10" }
+        ],
+        "Question": "How old were Uncle Deji’s children, David and Simi, when Ade moved in with them?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "The text states that David was about fifteen years old (two years younger than Ade, making Ade 17) and Simi had just completed JSS2 and was eleven years old."
+    },
+    "Question 32": {
+        "Options": [
+            { "Key": "A", "Value": "Playing the loudest beats possible" },
+            { "Key": "B", "Value": "Knowing not just how to beat the drum, but exactly when to stop without being told" },
+            { "Key": "C", "Value": "Changing outfits mid-performance" },
+            { "Key": "D", "Value": "Singing while drumming" }
+        ],
+        "Question": "What was the drummer’s secret to keeping his audience captivated during performances?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "The drummer’s assistant explained that he focuses deeply on one style and knows when to stop to keep the audience’s interest alive, prompting Ade to remark, “Best dancers know when to leave the stage.”"
+    },
+    "Question 33": {
+        "Options": [
+            { "Key": "A", "Value": "Uncle Deji stayed behind at the hospital" },
+            { "Key": "B", "Value": "The tragic reality of his father’s death and physical absence" },
+            { "Key": "C", "Value": "One of their neighbors accompanied them" },
+            { "Key": "D", "Value": "Ade went straight to boarding school" }
+        ],
+        "Question": "“I could not help but note that three men left home, but only two returned.” What does this statement signify?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "It poignantly highlights the permanence of death: Ade, his dad, and Uncle Deji left the house together, but his father’s body remained in the mortuary."
+    },
+    "Question 34": {
+        "Options": [
+            { "Key": "A", "Value": "Extremely wealthy" },
+            { "Key": "B", "Value": "Dirt poor and indebted" },
+            { "Key": "C", "Value": "Neither poor nor rich; he lived in a rented house and owned a car" },
+            { "Key": "D", "Value": "A billionaire philanthropist" }
+        ],
+        "Question": "What was the financial status of Ade’s father?",
+        "Answer": "C",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade describes his father as “not a poor man, but he was equally not rich. We lived in a rented house and he owned a car.”"
+    },
+    "Question 35": {
+        "Options": [
+            { "Key": "A", "Value": "Uncle Deji" },
+            { "Key": "B", "Value": "Ade’s father" },
+            { "Key": "C", "Value": "Jerry" },
+            { "Key": "D", "Value": "Gideon" }
+        ],
+        "Question": "Who playfully asked Ade, “My doctor, please, where is your license?” during breakfast role-play?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Ade’s father asked Ade this question during their Saturday breakfast role-play after explaining that doctors earn their title after years of learning."
+    },
+    "Question 36": {
+        "Options": [
+            { "Key": "A", "Value": "The glass equipment in the hospital" },
+            { "Key": "B", "Value": "The delicate, fleeting nature of human life and mortality" },
+            { "Key": "C", "Value": "The broken steering wheel of the car" },
+            { "Key": "D", "Value": "Simi’s emotional state" }
+        ],
+        "Question": "What does the title of Chapter Two, “Fragility”, primarily refer to?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Chapter Two deals directly with the sudden death of Ade’s father and Ade’s realization of how fragile human breath and life are."
+    },
+    "Question 37": {
+        "Options": [
+            { "Key": "A", "Value": "They ignored them completely" },
+            { "Key": "B", "Value": "They joined to console them and shared their own experiences" },
+            { "Key": "C", "Value": "They complained about the noise" },
+            { "Key": "D", "Value": "They offered them money for the burial" }
+        ],
+        "Question": "How did strangers in the hospital waiting room react to Ade and Uncle Deji’s grief?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Easy",
+        "Explanation": "Other relatives in the reception consoled them, teaching Ade that people care even when carrying their own heavy burdens."
+    },
+    "Question 38": {
+        "Options": [
+            { "Key": "A", "Value": "What if he had driven the car instead?" },
+            { "Key": "B", "Value": "What if he had not demanded much by stressing his father for an excursion?" },
+            { "Key": "C", "Value": "What if he had failed his WAEC exams?" },
+            { "Key": "D", "Value": "What if he had studied nursing instead?" }
+        ],
+        "Question": "What guilt-ridden “what if” plagued Ade’s mind the loudest after his father’s death?",
+        "Answer": "B",
+        "Topic": "Chapter 2",
+        "Difficulty": "Medium",
+        "Explanation": "Ade was haunted by the thought: “What if I had not demanded much by stressing him for an excursion?”"
+    },
+    "Question 39": {
+        "Options": [
+            { "Key": "A", "Value": "“Get inside and wash the dishes.”" },
+            { "Key": "B", "Value": "“Ekabo, baba okomi.”" },
+            { "Key": "C", "Value": "“Why did you bring so much luggage?”" },
+            { "Key": "D", "Value": "“You are unwelcome here.”" }
+        ],
+        "Question": "How did Mrs. Deji greet Ade when he arrived at their house the morning after his father’s death?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Mrs. Deji initially embraced him warmly with a fluent Yoruba accent, saying, “Ekabo, baba okomi.”"
+    },
+    "Question 40": {
+        "Options": [
+            { "Key": "A", "Value": "Medical doctor and pharmacist" },
+            { "Key": "B", "Value": "Lawyer and wholesale drink merchant" },
+            { "Key": "C", "Value": "Banker and fashion designer" },
+            { "Key": "D", "Value": "School principal and caterer" }
+        ],
+        "Question": "What professions did Mrs. Deji hold?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "The narrator states that Mrs. Deji earned more than Uncle Deji “both from her profession as a lawyer and her drink business.”"
+    },
+    "Question 41": {
+        "Options": [
+            { "Key": "A", "Value": "Fifty percent" },
+            { "Key": "B", "Value": "Twenty percent" },
+            { "Key": "C", "Value": "Thirty percent" },
+            { "Key": "D", "Value": "Ten percent" }
+        ],
+        "Question": "What percentage of the children’s last school fees did Mrs. Deji claim Uncle Deji contributed during their argument?",
+        "Answer": "C",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "During her heated outburst, Mrs. Deji yelled at Uncle Deji: “even in the last school fees, your contribution was just thirty percent.”"
+    },
+    "Question 42": {
+        "Options": [
+            { "Key": "A", "Value": "He disliked selling drinks" },
+            { "Key": "B", "Value": "A skill would make him independent, irreplaceable, and able to earn without limitation" },
+            { "Key": "C", "Value": "His friends forced him to choose a skill" },
+            { "Key": "D", "Value": "He wanted to avoid Mrs. Deji’s manager" }
+        ],
+        "Question": "Why did Ade choose to learn a skill rather than work in Mrs. Deji’s shop when given the choice?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Ade reasoned that working without a skill makes one easily replaceable, whereas learning a skill builds reputation and unlimited earning power."
+    },
+    "Question 43": {
+        "Options": [
+            { "Key": "A", "Value": "Tailoring under Mr. Moses" },
+            { "Key": "B", "Value": "Graphic design under Mr. Gideon" },
+            { "Key": "C", "Value": "Web development under Mr. Fredrick" },
+            { "Key": "D", "Value": "Photography under Mr. Nagoma" }
+        ],
+        "Question": "What skill did Ade enroll to learn, and who was his trainer?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Ade enrolled to learn graphic design under Mr. Gideon, as the chapter describes his training at the design shop."
+    },
+    "Question 44": {
+        "Options": [
+            { "Key": "A", "Value": "Deji’s secretary who wanted to be a lawyer" },
+            { "Key": "B", "Value": "Ade’s fellow trainee at the graphic design shop who aspired to study Nursing" },
+            { "Key": "C", "Value": "Simi’s schoolteacher who loved painting" },
+            { "Key": "D", "Value": "A street hawker who wanted to study Pharmacy" }
+        ],
+        "Question": "Who was Amaka, and what was her true career passion?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "Amaka learned graphic design for fun while awaiting university admission to study Nursing, and she shared her nursing textbooks with Ade during free time."
+    },
+    "Question 45": {
+        "Options": [
+            { "Key": "A", "Value": "Ade was wasting his money on useless tools" },
+            { "Key": "B", "Value": "Jotting notes during practicals without owning a personal laptop would eventually lead to forgetting what he learned" },
+            { "Key": "C", "Value": "Ade was too slow to understand graphic design" },
+            { "Key": "D", "Value": "Graphic design was not profitable" }
+        ],
+        "Question": "“You are pouring water into a tightly knitted basket.” What did Mr. Gideon mean by this metaphor?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Hard",
+        "Explanation": "Mr. Gideon used this metaphor to warn Ade that taking notes to practice later on Amaka’s laptop wasn’t sustainable without his own laptop."
+    },
+    "Question 46": {
+        "Options": [
+            { "Key": "A", "Value": "He won a lottery" },
+            { "Key": "B", "Value": "₦30,000 salary from Mrs. Deji’s shop, ₦9,000 profit from evening street hawking, ₦5,000 from Mr. Fredrick, and ₦6,000 from Mr. Gideon" },
+            { "Key": "C", "Value": "Uncle Deji sent him ₦50,000 from abroad" },
+            { "Key": "D", "Value": "Simi broke her piggy bank for him" }
+        ],
+        "Question": "How did Ade raise the money for his laptop over two months?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "The breakdown is ₦30,000 (expected salary) + ₦9,000 (evening retail drink sales) + ₦5,000 (Mr. Fredrick’s support) + ₦6,000 (Mr. Gideon’s support) = ₦50,000."
+    },
+    "Question 47": {
+        "Options": [
+            { "Key": "A", "Value": "Gideon" },
+            { "Key": "B", "Value": "Moses" },
+            { "Key": "C", "Value": "Fredrick" },
+            { "Key": "D", "Value": "Otche" }
+        ],
+        "Question": "Who was the manager at Mrs. Deji’s wholesale drink shop who allowed Ade to take packs of drinks to sell in the evenings?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "Ade negotiated with the shop manager, Mr. Moses, to sell packs of drinks in pieces after the shop closed at 7 p.m."
+    },
+    "Question 48": {
+        "Options": [
+            { "Key": "A", "Value": "“Character is like smoke, later or sooner it will spread.”" },
+            { "Key": "B", "Value": "“The child who spreads his arms is the one we carry.”" },
+            { "Key": "C", "Value": "“A river that forgets its source will dry up.”" },
+            { "Key": "D", "Value": "“Patience is the father of all virtues.”" }
+        ],
+        "Question": "Which Yoruba adage did Mr. Gideon quote after learning that Mr. Fredrick offered Ade ₦5,000?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Hard",
+        "Explanation": "Mr. Gideon quoted this adage to commend Ade’s proactive hustle, which attracted external help, and added ₦6,000 of his own money."
+    },
+    "Question 49": {
+        "Options": [
+            { "Key": "A", "Value": "Barrister Mrs. Deji" },
+            { "Key": "B", "Value": "Executive Officer Deji Molara" },
+            { "Key": "C", "Value": "Managing Director Molara Chambers" },
+            { "Key": "D", "Value": "Chief Executive Deji" }
+        ],
+        "Question": "What was engraved on Mrs. Deji’s office nameplate?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Ade noticed her nameplate on the large desk read “Executive Officer Deji Molara” in a bold golden font."
+    },
+    "Question 50": {
+        "Options": [
+            { "Key": "A", "Value": "Antithesis and irony" },
+            { "Key": "B", "Value": "Simile and onomatopoeia" },
+            { "Key": "C", "Value": "Apostrophe and allusion" },
+            { "Key": "D", "Value": "Litotes and pun" }
+        ],
+        "Question": "“…the woman who had the big brain full of knowledge of laws, but the small heart that broke them with ease.” This description of Mrs. Deji employs:",
+        "Answer": "A",
+        "Topic": "Chapter 3",
+        "Difficulty": "Hard",
+        "Explanation": "It contrasts “big brain” with “small heart” (antithesis) and highlights the irony of a lawyer casually violating moral and fair-labor laws."
+    },
+    "Question 51": {
+        "Options": [
+            { "Key": "A", "Value": "He dialed the number for Ade" },
+            { "Key": "B", "Value": "He scornfully asked, “Your Dad? Our Dad? Or My Dad?” and walked out on him" },
+            { "Key": "C", "Value": "He lent Ade the phone for five minutes" },
+            { "Key": "D", "Value": "He claimed the phone had no airtime" }
+        ],
+        "Question": "How did David react when Ade politely asked to borrow his phone to call Uncle Deji?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "David was consistently hostile and reminded Ade painfully that Uncle Deji was not his biological father."
+    },
+    "Question 52": {
+        "Options": [
+            { "Key": "A", "Value": "She compared him to a lazy drone" },
+            { "Key": "B", "Value": "She said street hawkers scurrying between cars were better than him carrying a big dream with small arms" },
+            { "Key": "C", "Value": "She called him a parasite" },
+            { "Key": "D", "Value": "She compared him to David" }
+        ],
+        "Question": "What harsh comparison did Mrs. Deji make when ordering Ade to quit graphic design and become a full-time street hawker?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "Mrs. Deji told him: “Those who scurry between cars on that street are way better than you who carry a big dream in his little heart but with small arms to achieve.”"
+    },
+    "Question 53": {
+        "Options": [
+            { "Key": "A", "Value": "She gave him her pocket money every Monday" },
+            { "Key": "B", "Value": "She brought home a Medicine textbook from her school every Friday" },
+            { "Key": "C", "Value": "She did his house chores for him" },
+            { "Key": "D", "Value": "She paid for his JAMB form" }
+        ],
+        "Question": "How did Simi secretly support Ade’s medical ambition while he was hawking on the streets?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Simi kept her promise to bring a Medicine textbook home every Friday so Ade could study, though exhaustion often made him fall asleep on the pages."
+    },
+    "Question 54": {
+        "Options": [
+            { "Key": "A", "Value": "Her uncle" },
+            { "Key": "B", "Value": "Her school counselor" },
+            { "Key": "C", "Value": "Her mathematics teacher" },
+            { "Key": "D", "Value": "Her family doctor" }
+        ],
+        "Question": "Who was Mr. Fredrick Induibuisi in relation to Simi?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "When Simi delivered Mr. Fredrick’s invitation letter to Ade, she whispered that he was “our counsellor in school, such a very good man.”"
+    },
+    "Question 55": {
+        "Options": [
+            { "Key": "A", "Value": "Six months" },
+            { "Key": "B", "Value": "Nine months" },
+            { "Key": "C", "Value": "One year" },
+            { "Key": "D", "Value": "Two years" }
+        ],
+        "Question": "How long did Uncle Deji state his business trip abroad would last?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Uncle Deji told Ade he would be staying away for “about nine months” for a business deal."
+    },
+    "Question 56": {
+        "Options": [
+            { "Key": "A", "Value": "Ade’s hidden talent in graphic design" },
+            { "Key": "B", "Value": "Mrs. Deji’s true hostile nature eventually surfacing despite her initial warm welcome" },
+            { "Key": "C", "Value": "David’s secret smoking habit" },
+            { "Key": "D", "Value": "Moses’s dishonesty" }
+        ],
+        "Question": "What does the Yoruba proverb “Character is like smoke, later or sooner it will spread” illustrate in Chapter 3?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "Ade uses this proverb to describe how Mrs. Deji’s kindness faded and her true oppressive character became glaringly obvious."
+    },
+    "Question 57": {
+        "Options": [
+            { "Key": "A", "Value": "50%" },
+            { "Key": "B", "Value": "80%" },
+            { "Key": "C", "Value": "100%" },
+            { "Key": "D", "Value": "60%" }
+        ],
+        "Question": "What percentage of his own expenses did Ade become responsible for once he started hawking full-time?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Medium",
+        "Explanation": "Ade notes that hawking daily earned him more than working in the shop and “made me responsible for about eighty percent of my expenses.”"
+    },
+    "Question 58": {
+        "Options": [
+            { "Key": "A", "Value": "It reflects the author Samuel Adekoya’s subtle slip of his own personal name into the narrative" },
+            { "Key": "B", "Value": "It was a secret code name for clients" },
+            { "Key": "C", "Value": "It stood for “Smart Apprentice”" },
+            { "Key": "D", "Value": "Ade asked to be called Sam" }
+        ],
+        "Question": "Why did Mr. Gideon occasionally refer to Ade as “Sam” in Chapter 3?",
+        "Answer": "A",
+        "Topic": "Chapter 3",
+        "Difficulty": "Hard",
+        "Explanation": "In the text, Mr. Gideon calls Ade “Sam” twice during their office conversation, reflecting the author Samuel Adekoya’s personal connection to the narrative."
+    },
+    "Question 59": {
+        "Options": [
+            { "Key": "A", "Value": "She laughed happily" },
+            { "Key": "B", "Value": "She gasped in shock and disbelief (“What? Mummy!”)" },
+            { "Key": "C", "Value": "She agreed with her mother" },
+            { "Key": "D", "Value": "She demanded one carton for herself" }
+        ],
+        "Question": "What was Simi’s reaction when her mother claimed the three cartons of noodles in the boot were for Ade?",
+        "Answer": "B",
+        "Topic": "Chapter 3",
+        "Difficulty": "Easy",
+        "Explanation": "Simi’s lips parted in surprise and her eyes widened in shock at her mother’s unfair treatment of Ade."
+    },
+    "Question 60": {
+        "Options": [
+            { "Key": "A", "Value": "Fredrick’s wife" },
+            { "Key": "B", "Value": "Margret, Mr. Fredrick’s maid" },
+            { "Key": "C", "Value": "Similoluwa" },
+            { "Key": "D", "Value": "Fredrick himself" }
+        ],
+        "Question": "Who opened the door for Ade when he arrived at Mr. Fredrick’s house at 8 a.m.?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "A polite lady who introduced herself as Margret, Mr. Fredrick’s maid, opened the door and took his bowl of drinks."
+    },
+    "Question 61": {
+        "Options": [
+            { "Key": "A", "Value": "In Abuja" },
+            { "Key": "B", "Value": "Abroad" },
+            { "Key": "C", "Value": "In Port Harcourt" },
+            { "Key": "D", "Value": "In Katsina State" }
+        ],
+        "Question": "Where did Mr. Fredrick’s wife and two children live?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Ade observed family photos on the sitting room wall and noted that Simi had told him Mr. Fredrick’s wife and two children lived abroad."
+    },
+    "Question 62": {
+        "Options": [
+            { "Key": "A", "Value": "Fredrick commanded him to prostrate" },
+            { "Key": "B", "Value": "While hesitating between Yoruba and Igbo greeting customs, Ade tripped on a floor threshold and fell forward onto his hands" },
+            { "Key": "C", "Value": "Margret pushed him down" },
+            { "Key": "D", "Value": "He slipped on a wet floor" }
+        ],
+        "Question": "How did Ade accidentally end up prostrating to greet Mr. Fredrick?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Unsure how to greet an Igbo man, Ade’s leg hit a threshold on the floor, causing him to stumble forward into a prostration, which Mr. Fredrick warmly praised as cultural respect."
+    },
+    "Question 63": {
+        "Options": [
+            { "Key": "A", "Value": "A productivity diary" },
+            { "Key": "B", "Value": "A time management chart" },
+            { "Key": "C", "Value": "A memory booster" },
+            { "Key": "D", "Value": "A success blueprint" }
+        ],
+        "Question": "What does Mr. Fredrick call his daily agenda written on a sticky note?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Mr. Fredrick explained: “I don’t just call it an agenda; I call it a time management chart,” drafted in five minutes after morning devotion to save hours."
+    },
+    "Question 64": {
+        "Options": [
+            { "Key": "A", "Value": "Because the brain is lazy" },
+            { "Key": "B", "Value": "Because the brain prioritizes involuntary vital functions (the “bleeding casualty”) over unrecorded schedules (the “headache”)" },
+            { "Key": "C", "Value": "Because we eat too much sugar" },
+            { "Key": "D", "Value": "Because only genius brains can multitask" }
+        ],
+        "Question": "In Mr. Fredrick’s hospital analogy, why does the human brain sometimes fail to remind us of our daily plans at the right time?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Hard",
+        "Explanation": "Mr. Fredrick compared vital organs to a bleeding patient and daily tasks to a headache; writing plans down signals their importance to the brain."
+    },
+    "Question 65": {
+        "Options": [
+            { "Key": "A", "Value": "His father forbade writing on walls" },
+            { "Key": "B", "Value": "Having something tangible to lose if he failed drove him to execute every plan written on it" },
+            { "Key": "C", "Value": "The wall paint was too dark" },
+            { "Key": "D", "Value": "He wanted to carry the wall around" }
+        ],
+        "Question": "Why did young Mr. Fredrick buy a sticky note with his hard-earned money rather than writing his agenda on his bedroom wall?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "He believed humans are driven more to action when they have something to lose, such as the hard-earned money he spent on the sticky note."
+    },
+    "Question 66": {
+        "Options": [
+            { "Key": "A", "Value": "He starts with the hardest task first" },
+            { "Key": "B", "Value": "He starts with effortless tasks (like eating or placing a book on the desk) so ticking them off inspires him to tackle harder tasks" },
+            { "Key": "C", "Value": "He promises himself a monetary reward" },
+            { "Key": "D", "Value": "He sets alarms every ten minutes" }
+        ],
+        "Question": "What psychological trick does Mr. Fredrick use when writing his daily agenda to build momentum?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Ticking off simple initial tasks builds process momentum and psychological joy that motivates completing difficult tasks."
+    },
+    "Question 67": {
+        "Options": [
+            { "Key": "A", "Value": "Jean-Paul Sartre" },
+            { "Key": "B", "Value": "Voltaire" },
+            { "Key": "C", "Value": "Andre Gide" },
+            { "Key": "D", "Value": "Albert Camus" }
+        ],
+        "Question": "Which French author and philosopher did Mr. Fredrick quote before discussing the SMART goal framework?",
+        "Answer": "C",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick quoted Andre Gide: “Everything has been said before but since everyone refused to listen, we have to keep going back and beginning all over again.”"
+    },
+    "Question 68": {
+        "Options": [
+            { "Key": "A", "Value": "Ambitious" },
+            { "Key": "B", "Value": "Achievable" },
+            { "Key": "C", "Value": "Accountable" },
+            { "Key": "D", "Value": "Accurate" }
+        ],
+        "Question": "In the SMART acronym explained by Ade, what does the letter ‘A’ stand for?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Ade defined ‘S’ as Specific, ‘M’ as Measurable, ‘A’ as Achievable, ‘R’ as Relevant, and ‘T’ as Time-bound."
+    },
+    "Question 69": {
+        "Options": [
+            { "Key": "A", "Value": "The day he is beaten and publicly humiliated" },
+            { "Key": "B", "Value": "The day he wakes peacefully and goes to sleep at night without learning anything new" },
+            { "Key": "C", "Value": "The day he loses all his money" },
+            { "Key": "D", "Value": "The day his friends betray him" }
+        ],
+        "Question": "According to Mr. Fredrick’s father, what was the worst day of a man’s life?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick’s father believed humans never remain neutral; they either increase or decrease in knowledge, comparing the mind to a mildly wet bucket that dries if not replenished."
+    },
+    "Question 70": {
+        "Options": [
+            { "Key": "A", "Value": "His gun jammed" },
+            { "Key": "B", "Value": "He set his limit at seven lacerations based on previous hunters’ wounds, so the eighth laceration overwhelmed his mind with pain" },
+            { "Key": "C", "Value": "The villagers called him back" },
+            { "Key": "D", "Value": "He ran out of ammunition" }
+        ],
+        "Question": "In the story of the village terrorized by a strange wolf, why did the fearless hunter fail on his first attempt despite enduring seven lacerations?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Hard",
+        "Explanation": "Because his brain had registered seven lacerations as his endurance limit, the unexpected eighth laceration broke his resolve on his first adventure."
+    },
+    "Question 71": {
+        "Options": [
+            { "Key": "A", "Value": "He brought ten other hunters with him" },
+            { "Key": "B", "Value": "His reasons (saving the young and elderly from starvation) became greater than his reality (the physical pain of the wolf)" },
+            { "Key": "C", "Value": "He poisoned the wolf’s food" },
+            { "Key": "D", "Value": "The king gave him magical armor" }
+        ],
+        "Question": "What enabled the hunter to finally defeat the wolf on his second attempt?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "This illustrates the chapter’s core theme: “When you have a reason greater than your reality, then no challenge can stop you from achieving your goal.”"
+    },
+    "Question 72": {
+        "Options": [
+            { "Key": "A", "Value": "Wounds are invisible, while scars are visible" },
+            { "Key": "B", "Value": "Telling a story with wounds earns pity while still trapped in adversity; telling it with scars inspires the world after healing and overcoming" },
+            { "Key": "C", "Value": "Wounds heal faster than scars" },
+            { "Key": "D", "Value": "Only warriors have scars" }
+        ],
+        "Question": "According to Mr. Fredrick, what is the difference between telling a story with wounds versus scars?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Scars indicate healing and resilience. Sharing struggles after overcoming them inspires others, whereas sharing while still defeated only evokes pity."
+    },
+    "Question 73": {
+        "Options": [
+            { "Key": "A", "Value": "A brand-new laptop" },
+            { "Key": "B", "Value": "A small Nokia button phone with a memory card" },
+            { "Key": "C", "Value": "An envelope containing ₦20,000" },
+            { "Key": "D", "Value": "A medical stethoscope" }
+        ],
+        "Question": "What gift did Mr. Fredrick give Ade at the end of their counseling session?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Mr. Fredrick gave Ade a small Nokia phone with a memory card, which later played a decisive courtroom role."
+    },
+    "Question 74": {
+        "Options": [
+            { "Key": "A", "Value": "He paid Mrs. Deji to release Ade" },
+            { "Key": "B", "Value": "He bought all of Ade’s drinks every three days so Ade could rest and read in his library" },
+            { "Key": "C", "Value": "He hired a private tutor for Ade" },
+            { "Key": "D", "Value": "He enrolled Ade in evening classes" }
+        ],
+        "Question": "How did Mr. Fredrick help Ade create time to study after their meeting?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick increased his patronage, buying Ade’s wares every three days so Ade could use the remaining hours to study in his house."
+    },
+    "Question 75": {
+        "Options": [
+            { "Key": "A", "Value": "Deji’s diamond ring" },
+            { "Key": "B", "Value": "Deji’s golden necklace" },
+            { "Key": "C", "Value": "Uncle Deji’s wristwatch" },
+            { "Key": "D", "Value": "A bundle of foreign currency" }
+        ],
+        "Question": "What missing item triggered the search of Ade and David’s bags upon Uncle Deji’s return?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "On a Monday morning while dressing for an event, Mrs. Deji shouted, “My golden necklace is missing,” and insisted on searching Ade and David’s bags."
+    },
+    "Question 76": {
+        "Options": [
+            { "Key": "A", "Value": "Marijuana" },
+            { "Key": "B", "Value": "Cocaine" },
+            { "Key": "C", "Value": "Tramadol" },
+            { "Key": "D", "Value": "Heroin" }
+        ],
+        "Question": "What illicit substance was allegedly found inside Ade’s bag?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Mrs. Deji pulled out a wrapped paper spilling white powder, which David immediately identified as “cocaine.”"
+    },
+    "Question 77": {
+        "Options": [
+            { "Key": "A", "Value": "He ran out of the house immediately" },
+            { "Key": "B", "Value": "He instantly recognized the white powder as cocaine, prompting Mrs. Deji to claim Ade was teaching her children bad habits" },
+            { "Key": "C", "Value": "He confessed to planting it" },
+            { "Key": "D", "Value": "He laughed uncontrollably" }
+        ],
+        "Question": "How did David’s reaction inadvertently raise suspicion about him?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Hard",
+        "Explanation": "David’s immediate identification of the substance (“Mom, it’s cocaine!”) strongly hints that he was familiar with drugs and likely planted it to frame Ade."
+    },
+    "Question 78": {
+        "Options": [
+            { "Key": "A", "Value": "EFCC" },
+            { "Key": "B", "Value": "NDLEA" },
+            { "Key": "C", "Value": "DSS" },
+            { "Key": "D", "Value": "NAFDAC" }
+        ],
+        "Question": "Which law enforcement agency did Uncle Deji threaten to call when the substance was found?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Furious, Uncle Deji picked up his phone and shouted, “NDLEA people would be here right away!”"
+    },
+    "Question 79": {
+        "Options": [
+            { "Key": "A", "Value": "She wanted to forgive Ade" },
+            { "Key": "B", "Value": "She claimed calling them might be brutal and insisted on immediately throwing Ade out of the house instead" },
+            { "Key": "C", "Value": "She realized the powder was baking soda" },
+            { "Key": "D", "Value": "Simi begged her not to" }
+        ],
+        "Question": "Why did Mrs. Deji stop Uncle Deji from calling the NDLEA?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mrs. Deji snatched the phone and insisted on evicting Ade immediately rather than involving authorities, which could have exposed David."
+    },
+    "Question 80": {
+        "Options": [
+            { "Key": "A", "Value": "Simi stole them from the library" },
+            { "Key": "B", "Value": "Fredrick was the one giving the books to Simi for Ade" },
+            { "Key": "C", "Value": "The books belonged to Mr. Fredrick’s wife" },
+            { "Key": "D", "Value": "David had bought the books" }
+        ],
+        "Question": "What secret did Mr. Fredrick reveal to Ade regarding the Medicine textbooks Simi had been bringing home?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick revealed, “I have been giving Similoluwa the books after she told me about you and that made me decide to meet with you today.”"
+    },
+    "Question 81": {
+        "Options": [
+            { "Key": "A", "Value": "Ade’s father" },
+            { "Key": "B", "Value": "Fredrick" },
+            { "Key": "C", "Value": "Bunmi" },
+            { "Key": "D", "Value": "Nagoma" }
+        ],
+        "Question": "“The best way to express our faith is to prepare for what we pray for.” Who spoke these words?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick told Ade this when Ade confessed he hadn’t been reading much while hoping Mrs. Deji would change."
+    },
+    "Question 82": {
+        "Options": [
+            { "Key": "A", "Value": "“Don’t eat anything his maid offers you.”" },
+            { "Key": "B", "Value": "“Go with more than one pen, Mr. Fredrick is a talkative when it comes to coaching.”" },
+            { "Key": "C", "Value": "“Make sure you wear a suit.”" },
+            { "Key": "D", "Value": "“Do not mention my name to him.”" }
+        ],
+        "Question": "What warning did Simi jokingly give Ade before he left for Mr. Fredrick’s house?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Simi knew Mr. Fredrick loved deep mentoring sessions and advised Ade to take extra pens."
+    },
+    "Question 83": {
+        "Options": [
+            { "Key": "A", "Value": "Modernization improves local culture" },
+            { "Key": "B", "Value": "People subconsciously replace their own heritage with the cultures of those who value theirs more" },
+            { "Key": "C", "Value": "All cultures eventually merge into one" },
+            { "Key": "D", "Value": "Culture becomes irrelevant in modern science" }
+        ],
+        "Question": "What did Mr. Fredrick say happens to cultural values when people embrace modernization blindly?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Medium",
+        "Explanation": "Mr. Fredrick remarked that we get our culture “replaced subconsciously with the cultures of those who find pride and value in expressing theirs more than we do.”"
+    },
+    "Question 84": {
+        "Options": [
+            { "Key": "A", "Value": "She helped him up" },
+            { "Key": "B", "Value": "She kicked his hand off her leg and walked away in anger" },
+            { "Key": "C", "Value": "She gave him transport fare" },
+            { "Key": "D", "Value": "She locked him in the bathroom" }
+        ],
+        "Question": "How did Mrs. Deji physically respond when Ade knelt and wrapped his arms around her foot pleading for mercy?",
+        "Answer": "B",
+        "Topic": "Chapter 4",
+        "Difficulty": "Easy",
+        "Explanation": "Mrs. Deji coldly kicked his hand off her leg and warned him not to be in the house when she returned."
+    },
+    "Question 85": {
+        "Options": [
+            { "Key": "A", "Value": "Fredrick refused to open the gate" },
+            { "Key": "B", "Value": "Fredrick had relocated, and a new family now occupied the rented apartment" },
+            { "Key": "C", "Value": "Fredrick had travelled to Katsina" },
+            { "Key": "D", "Value": "Ade forgot the address" }
+        ],
+        "Question": "Why could Ade not seek refuge at Mr. Fredrick’s house after being thrown out by Uncle Deji?",
+        "Answer": "B",
+        "Topic": "Chapter 5",
+        "Difficulty": "Easy",
+        "Explanation": "When Ade went to Mr. Fredrick’s house, a strange lady informed him they had rented the apartment through an agent and didn’t know Mr. Fredrick."
+    },
+    "Question 86": {
+        "Options": [
+            { "Key": "A", "Value": "Hope Alive Orphanage" },
+            { "Key": "B", "Value": "The Pathfinder Orphanage" },
+            { "Key": "C", "Value": "Grace Haven Home" },
+            { "Key": "D", "Value": "New Dawn Orphanage" }
+        ],
+        "Question": "What was the name of the orphanage where Ade stopped to rest on a bench at dusk?",
+        "Answer": "B",
+        "Topic": "Chapter 5",
+        "Difficulty": "Easy",
+        "Explanation": "Exhausted from walking miles, Ade rested on a bench outside a well-maintained building inscribed “The Pathfinder Orphanage.”"
+    },
+    "Question 87": {
+        "Options": [
+            { "Key": "A", "Value": "He realized it was owned by Uncle Deji" },
+            { "Key": "B", "Value": "He remembered his father’s story that his late mother was raised in that orphanage and met his father there during a university break" },
+            { "Key": "C", "Value": "He decided to apply for a job as a security guard there" },
+            { "Key": "D", "Value": "He remembered Jerry lived nearby" }
+        ],
+        "Question": "What emotional realization struck Ade when he saw the name of the orphanage?",
+        "Answer": "B",
+        "Topic": "Chapter 5",
+        "Difficulty": "Medium",
+        "Explanation": "Ade connected his eviction (“the process”) to resting at his late mother’s orphanage (“the purpose”), renewing his determination not to let his future descendants suffer as he did."
+    },
+    "Question 88": {
+        "Options": [
+            { "Key": "A", "Value": "Wealth and education" },
+            { "Key": "B", "Value": "Physical beauty and character/attitude respectively" },
+            { "Key": "C", "Value": "Youth and old age" },
+            { "Key": "D", "Value": "Family background and career" }
+        ],
+        "Question": "According to Ade’s father’s story about meeting Ade’s mother, what do a building’s exterior and interior represent?",
+        "Answer": "B",
+        "Topic": "Chapter 5",
+        "Difficulty": "Medium",
+        "Explanation": "Ade’s father explained that exterior beauty captivates attention, while interior character determines whether a building is worth buying."
+    },
+    "Question 89": {
+        "Options": [
+            { "Key": "A", "Value": "Uncle Deji" },
+            { "Key": "B", "Value": "Jerry and three of his gang members" },
+            { "Key": "C", "Value": "Nagoma" },
+            { "Key": "D", "Value": "David" }
+        ],
+        "Question": "Who picked Ade up in a tinted Honda car just as he left the orphanage bench?",
+        "Answer": "B",
+        "Topic": "Chapter 5",
+        "Difficulty": "Easy",
+        "Explanation": "Jerry, Ade’s old secondary school friend, spotted him walking in dusty clothes and offered him a ride in his tinted Honda car."
+    }
+}

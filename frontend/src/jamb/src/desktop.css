@@ -1,0 +1,70 @@
+.workspace{display:flex;flex:1;min-height:0;flex-direction:column;min-width:0}
+aside,.top{display:none}
+.badge{background:#ffda33;border-radius:50%;display:grid;place-items:center;width:68px;height:68px;font-weight:600;margin-bottom:8px}
+.paper{font-size:94px;filter:drop-shadow(0 3px 6px #0002)}
+.large .rich{font-size:21px}
+.dashboard section{margin-top:20px}
+@media(min-width:850px){
+ion-app,.shell{background:#f6f8fb}
+.shell{width:100%;flex-direction:row;color:#22272e}
+header,nav,.Exam .tools,.Exam .grid+ion-button{display:none}
+aside{display:flex;flex-direction:column;gap:8px;background:white;width:clamp(210px,20vw,252px);padding:20px;margin-top:65px;border-right:1px solid #eee;overflow:auto}
+aside button{color:#42464a;padding:12px 14px;gap:14px;font-weight:450;text-align:left;border-radius:10px;min-height:46px}
+aside button:hover,.highlight{background:#edf3ff;color:#062b55}
+aside ion-icon{font-size:18px}
+aside button span{font-weight:600}
+aside button small{margin-top:4px;color:#737980}
+aside button span+ion-icon,aside button:has(span) ion-icon{font-size:38px}
+.user{padding:0;margin-bottom:18px;color:#202631}
+.user i{width:40px;height:40px;display:grid;place-items:center;background:#e2e5ec;border-radius:50%;font-style:normal;flex:none}
+.user b{overflow-wrap:anywhere;flex:1}
+main{padding:31px clamp(26px,3.3vw,62px) 48px;position:relative}
+.top{display:flex;justify-content:space-between;margin-bottom:15px}
+.top button{border:1px solid #ddd;border-radius:8px;padding:9px 13px;font-weight:400;color:#242a30}
+.Home .top{float:right}
+main h1,main h2{font-weight:500;letter-spacing:0}
+main h1{font-size:24px;margin:0 0 25px}
+main p{font-size:16px;line-height:1.8;color:#282e35}
+.intro{margin-bottom:30px}
+.intro button,.intro span{min-height:46px;padding:12px 16px;font-weight:450;font-size:15px}
+.dashboard,.practice{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;max-width:1100px;align-items:start}
+.dashboard section,.practice section,section{padding:24px;border:none;border-radius:12px;margin:0 0 18px}
+.dashboard section h2,.practice h2{font-size:23px}
+.tiles{gap:18px;margin:30px 0 36px}
+.tiles button{background:#f5f5f5;font-size:15px;min-height:120px;padding:16px;font-weight:400;gap:5px;color:#111}
+.tiles button span{font-size:23px}
+.dashboard section:last-child ion-button{--background:white;--color:#243444;border:1px solid #ccc;border-radius:8px}
+.practice{grid-template-columns:1fr 1.07fr;max-width:930px}
+.practice>section p{font-size:14px;margin-top:25px}
+.practice select{border:1px solid #899199;border-radius:3px}
+.practice .clock{max-width:230px}
+.practice section{padding:20px}
+ion-button{height:42px;--border-radius:6px;font-weight:400}
+.Setup main>*{max-width:520px}
+.subject{background:#f0f1f2;padding:12px;margin:13px 0}
+footer{display:flex;gap:18px;align-items:center;padding:8px 3vw}
+footer ion-button{width:240px;margin-left:auto}
+footer select{width:140px}
+.Exam aside{background:#eff1f4;margin:0;width:260px;padding:16px;gap:16px}
+.Exam aside section{padding:16px;margin:0}
+.Exam .user{margin:10px 0 25px;width:100%}
+.leave,.send{width:100%;background:#ef464c;color:white;justify-content:center;border-radius:6px}
+.leave:hover{background:#c52d32}
+.send{background:#9fc6ff;margin-top:auto;color:#14243b}
+.timer{display:flex;align-items:center;justify-content:space-between}
+.timer b{color:#123c91;background:#e6efff;padding:14px;border-radius:7px}
+.actions button{width:100%;font-size:14px;padding:8px 0}
+.actions textarea{height:90px}
+.Exam main{background:#f4f6f9}
+.switch{border-bottom:1px solid #ddd}
+.switch button{font-size:16px;padding:10px}
+.Exam .split{margin:5px 0 15px}
+.Exam .split b{font-weight:400;font-size:14px}
+.Exam h3{font-weight:400;padding:17px}
+.option{margin-bottom:12px;font-size:16px;padding:14px}
+.option:enabled{color:#d42d1c}
+.grid{grid-template-columns:repeat(10,1fr)}
+.grid button{font-weight:400}
+.Exam main>h2{font-size:14px;color:#53657b}
+}
+@media(min-width:850px) and (max-width:1080px){.dashboard{grid-template-columns:1fr}.grid{grid-template-columns:repeat(8,1fr)}}

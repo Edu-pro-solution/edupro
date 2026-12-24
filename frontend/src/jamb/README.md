@@ -1,0 +1,4 @@
+# EduPro CBT web
+This is a standalone React web edition based on the earlier EduPro project. It does not contain changes from the inaccessible cbt.zip. Use Node 22.12+ or 24. Run npm ci then npm run dev. For hosting run npm run build and serve the contents of build over HTTPS. Keep bank.js and assets alongside index.html. The separate static ZIP already contains the build. Use a web server instead of opening index.html directly.
+
+The desktop layout starts at 850 CSS pixels. Profiles, notes, saved questions, reports and scores use browser storage on the current origin. Anyone using that browser can switch users. Error reports stay in Notes. No authentication, activation server, forum, SSCE download, cloud sync or private exam security is provided. The bank is delivered to browsers including answers. Check question quality and distribution rights before deployment. The earlier bank includes supplemental Arabic entries.
