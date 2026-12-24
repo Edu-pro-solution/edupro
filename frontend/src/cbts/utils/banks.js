@@ -1,54 +1,30 @@
-import bank0 from "../bank/Accounts.json";
-import bank1 from "../bank/Agriculture.json";
-import bank2 from "../bank/Arabic.json";
-import bank3 from "../bank/Biology.json";
-import bank4 from "../bank/CRK.json";
-import bank5 from "../bank/Chemistry.json";
-import bank6 from "../bank/Commerce.json";
-import bank7 from "../bank/Economics.json";
-import bank8 from "../bank/English.json";
-import bank9 from "../bank/Fine Arts.json";
-import bank10 from "../bank/French.json";
-import bank11 from "../bank/Geography.json";
-import bank12 from "../bank/Government.json";
-import bank13 from "../bank/Hausa.json";
-import bank14 from "../bank/History.json";
-import bank15 from "../bank/Home Economics.json";
-import bank16 from "../bank/IRK.json";
-import bank17 from "../bank/Igbo.json";
-import bank18 from "../bank/Literature in English.json";
-import bank19 from "../bank/Mathematics.json";
-import bank20 from "../bank/Music.json";
-import bank21 from "../bank/Physics.json";
-import bank22 from "../bank/The Lekki Headmaster.json";
-import bank23 from "../bank/The Life Changer.json";
-import bank24 from "../bank/Wounds to Wings.json";
-import bank25 from "../bank/Yoruba.json";
-export default {
-  "Accounts": bank0,
-  "Agriculture": bank1,
-  "Arabic": bank2,
-  "Biology": bank3,
-  "CRK": bank4,
-  "Chemistry": bank5,
-  "Commerce": bank6,
-  "Economics": bank7,
-  "English": bank8,
-  "Fine Arts": bank9,
-  "French": bank10,
-  "Geography": bank11,
-  "Government": bank12,
-  "Hausa": bank13,
-  "History": bank14,
-  "Home Economics": bank15,
-  "IRK": bank16,
-  "Igbo": bank17,
-  "Literature in English": bank18,
-  "Mathematics": bank19,
-  "Music": bank20,
-  "Physics": bank21,
-  "The Lekki Headmaster": bank22,
-  "The Life Changer": bank23,
-  "Wounds to Wings": bank24,
-  "Yoruba": bank25,
+const loaders = {
+  "Accounts": () => import("../bank/Accounts.json").then(module => module.default),
+  "Agriculture": () => import("../bank/Agriculture.json").then(module => module.default),
+  "Arabic": () => import("../bank/Arabic.json").then(module => module.default),
+  "Biology": () => import("../bank/Biology.json").then(module => module.default),
+  "CRK": () => import("../bank/CRK.json").then(module => module.default),
+  "Chemistry": () => import("../bank/Chemistry.json").then(module => module.default),
+  "Commerce": () => import("../bank/Commerce.json").then(module => module.default),
+  "Economics": () => import("../bank/Economics.json").then(module => module.default),
+  "English": () => import("../bank/English.json").then(module => module.default),
+  "Fine Arts": () => import("../bank/Fine Arts.json").then(module => module.default),
+  "French": () => import("../bank/French.json").then(module => module.default),
+  "Geography": () => import("../bank/Geography.json").then(module => module.default),
+  "Government": () => import("../bank/Government.json").then(module => module.default),
+  "Hausa": () => import("../bank/Hausa.json").then(module => module.default),
+  "History": () => import("../bank/History.json").then(module => module.default),
+  "Home Economics": () => import("../bank/Home Economics.json").then(module => module.default),
+  "IRK": () => import("../bank/IRK.json").then(module => module.default),
+  "Igbo": () => import("../bank/Igbo.json").then(module => module.default),
+  "Literature in English": () => import("../bank/Literature in English.json").then(module => module.default),
+  "Mathematics": () => import("../bank/Mathematics.json").then(module => module.default),
+  "Music": () => import("../bank/Music.json").then(module => module.default),
+  "Physics": () => import("../bank/Physics.json").then(module => module.default),
+  "The Lekki Headmaster": () => import("../bank/The Lekki Headmaster.json").then(module => module.default),
+  "The Life Changer": () => import("../bank/The Life Changer.json").then(module => module.default),
+  "Wounds to Wings": () => import("../bank/Wounds to Wings.json").then(module => module.default),
+  "Yoruba": () => import("../bank/Yoruba.json").then(module => module.default),
 };
+
+export default loaders;

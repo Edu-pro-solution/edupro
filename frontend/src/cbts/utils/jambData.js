@@ -20,9 +20,11 @@ export async function loadManifest() {
   }
 }
 
-export function ids(name) {
+export function ids(name) { return pools.get(name) || []; }
+export async function loadAllQuestions(name) {
   if (pools.has(name)) return pools.get(name);
-  const rows = banks[name];
+  const rows = await banks[name]();
+  if (pools.has(name)) return pools.get(name);
   if (!Array.isArray(rows)) throw Error("Unknown subject");
   const latest = years(name)[0];
   let indexes = rows.map((_, i) => i);
@@ -38,16 +40,16 @@ export function ids(name) {
   pools.set(name, keys);
   return keys;
 }
-export const preload = name => ids(name);
-export async function loadAllQuestions(name) { return ids(name); }
+export const preload = name => loadAllQuestions(name).catch(() => {});
 export async function restore(keys) {
+  await Promise.all([...new Set(keys.map(key => key.split("|")[0]))].map(loadAllQuestions));
   for (const key of keys) {
     const name = key.split("|")[0];
     if (!ids(name).includes(key)) throw Error("Question unavailable");
   }
 }
 export async function loadSubjectQuestions(name, topics = [], limit = 50, year = "") {
-  const list = ids(name).filter(key => !year || questions[key].source === year);
+  const list = (await loadAllQuestions(name)).filter(key => !year || questions[key].source === year);
   if (!list.length) throw Error("No questions for this year");
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
