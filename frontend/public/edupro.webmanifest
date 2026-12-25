@@ -1,0 +1,17 @@
+{
+  "name": "EduPro JAMB CBT",
+  "short_name": "EduPro",
+  "id": "/cbt",
+  "start_url": "/cbt",
+  "scope": "/cbt",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#042954",
+  "icons": [
+    {
+      "src": "/edupro-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

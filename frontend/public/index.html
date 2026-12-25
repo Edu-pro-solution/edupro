@@ -10,10 +10,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
     />
-    <link
-      rel="manifest"
-      href="https://devsnews.com/template/sasup-prev/sasup/site.webmanifest/"
-    />
+    
      <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link rel="shortcut icon" type="image/x-icon" href="crop.png" />
@@ -96,7 +93,40 @@
     <link rel="stylesheet" href="assets/css/meanmenu.css" />
     <link rel="stylesheet" href="assets/css/swipper.css" />
     <link rel="stylesheet" href="assets/css/main.css" />
-  </head>
+  
+<script id="edupro-install">
+if (/^\/cbt(?:\/|$)/.test(location.pathname)) {
+  function add(tag,attrs){document.head.appendChild(Object.assign(document.createElement(tag),attrs))}
+  add('link',{rel:'manifest',href:'/edupro.webmanifest'});
+  add('link',{rel:'apple-touch-icon',href:'/edupro-icon.png'});
+  add('meta',{name:'apple-mobile-web-app-title',content:'EduPro'});
+  add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});
+  add('meta',{name:'theme-color',content:'#042954'});
+  if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) {
+    window.addEventListener('load',async()=>{
+      if(!('serviceWorker' in navigator))return;
+      const box=document.createElement('div');
+      box.setAttribute('role','status');
+      box.style.cssText='position:fixed;z-index:2147483647;bottom:12%;left:50%;transform:translateX(-50%);background:#042954;color:white;padding:12px 18px;border-radius:12px;text-align:center;font:15px system-ui;width:min(80%,340px)';
+      function say(msg){box.textContent=msg;document.body.appendChild(box)}
+      try{
+        const reg=await navigator.serviceWorker.register('/edupro-sw.js',{scope:'/cbt',updateViaCache:'none'});
+        if(!reg.active){
+          say('Saving practice files for offline use. Keep EduPro open.');
+          const worker=reg.installing||reg.waiting;
+          if(worker)worker.addEventListener('statechange',()=>{
+            if(worker.state==='activated'||worker.state==='redundant'){
+              say(worker.state==='activated'?'Practice files saved for offline use.':'Offline download failed. Reopen online to retry.');
+              setTimeout(()=>box.remove(),5000);
+            }
+          });
+        }
+      }catch(e){say('Offline setup unavailable. Reopen online to retry.');setTimeout(()=>box.remove(),5000)}
+    });
+  }
+}
+</script>
+</head>
 
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
