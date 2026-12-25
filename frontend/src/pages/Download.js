@@ -165,8 +165,10 @@ const Download = () => {
       </h4>
       <p class="feature-content-desc-2" style={{ color: "#042954" }}>
         <a
-          href="https://drive.usercontent.google.com/download?id=17a_MWo-z6v6VInIkBRKIu0M6dCojpedu&export=download&confirm=t"
-          
+          // href="https://drive.usercontent.google.com/download?id=17a_MWo-z6v6VInIkBRKIu0M6dCojpedu&export=download&confirm=t"
+          href="https://drive.usercontent.google.com/download?id=1qVrlOGObORp9AGyIqizTQxUW5s6FJVwL&export=download&confirm=t"
+  target="_blank"
+  rel="noopener noreferrer"
         >
           <button
             style={{
