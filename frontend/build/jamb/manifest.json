@@ -1,0 +1,467 @@
+{
+  "subjects": [
+    {
+      "name": "Accounts",
+      "files": [
+        "1995.json",
+        "1998.json",
+        "1999.json",
+        "2000.json",
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Agriculture",
+      "files": [
+        "2013.json",
+        "2015.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Arabic",
+      "files": [
+        "2019.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Biology",
+      "files": [
+        "1995.json",
+        "1997.json",
+        "1998.json",
+        "1999.json",
+        "2000.json",
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Chemistry",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Commerce",
+      "files": [
+        "1995.json",
+        "1997.json",
+        "1998.json",
+        "1999.json",
+        "2000.json",
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "CRK",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Economics",
+      "files": [
+        "1995.json",
+        "1997.json",
+        "1998.json",
+        "1999.json",
+        "2000.json",
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "English",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Fine Arts",
+      "files": [
+        "2010.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "French",
+      "files": [
+        "2010.json",
+        "2011.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Geography",
+      "files": [
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Government",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Hausa",
+      "files": [
+        "2010.json",
+        "2011.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "History",
+      "files": [
+        "2002.json",
+        "2008.json",
+        "2010.json",
+        "2012.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Home Economics",
+      "files": [
+        "2010.json",
+        "2012.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Igbo",
+      "files": [
+        "2010.json",
+        "2011.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "IRK",
+      "files": [
+        "2002.json",
+        "2003.json",
+        "2008.json",
+        "2011.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Literature in English",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Mathematics",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Music",
+      "files": [
+        "2018.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Physics",
+      "files": [
+        "2001.json",
+        "2002.json",
+        "2003.json",
+        "2004.json",
+        "2005.json",
+        "2006.json",
+        "2007.json",
+        "2008.json",
+        "2009.json",
+        "2010.json",
+        "2011.json",
+        "2012.json",
+        "2013.json",
+        "2014.json",
+        "2015.json",
+        "2016.json",
+        "2017.json",
+        "2018.json",
+        "2019.json",
+        "2020.json",
+        "2021.json",
+        "2022.json",
+        "2023.json",
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "The Lekki Headmaster",
+      "files": [
+        "2024.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "The Life Changer",
+      "files": [
+        "2021.json",
+        "Topics.json"
+      ]
+    },
+    {
+      "name": "Yoruba",
+      "files": [
+        "2002.json",
+        "2007.json",
+        "Topics.json"
+      ]
+    }
+  ]
+}

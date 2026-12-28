@@ -166,10 +166,11 @@ const Download = () => {
       <p class="feature-content-desc-2" style={{ color: "#042954" }}>
         <a
           // href="https://drive.usercontent.google.com/download?id=17a_MWo-z6v6VInIkBRKIu0M6dCojpedu&export=download&confirm=t"
-          href="https://drive.usercontent.google.com/download?id=1qVrlOGObORp9AGyIqizTQxUW5s6FJVwL&export=download&confirm=t"
+          // href="https://drive.usercontent.google.com/download?id=1qVrlOGObORp9AGyIqizTQxUW5s6FJVwL&export=download&confirm=t"
+          href="https://drive.google.com/file/d/1E4Qov9NsJF9gfej402UHmLFAmqbEcbK6/view?usp=sharing"
   target="_blank"
   rel="noopener noreferrer"
-        >
+        > 
           <button
             style={{
               backgroundColor: "#042954",
