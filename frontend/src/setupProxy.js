@@ -2,6 +2,7 @@
 const path = require("node:path");
 const { pathToFileURL } = require("node:url");
 module.exports = function attachCbts(app) {
+  if (!require("node:fs").existsSync(path.resolve(__dirname, "../cbts-server/server.mjs"))) return;
   const api = import(
     pathToFileURL(path.resolve(__dirname, "../cbts-server/server.mjs")).href
   );

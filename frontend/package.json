@@ -44,11 +44,14 @@
     "yup": "^1.1.1"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "node marketing/generate.cjs && node marketing/preview.cjs",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
-    "postbuild": "node EduPro-PWA/offline.cjs"
+    "postbuild": "node EduPro-PWA/offline.cjs && node marketing/generate.cjs",
+    "build:marketing": "node marketing/generate.cjs",
+    "preview": "node marketing/preview.cjs",
+    "start:legacy": "react-scripts start"
   },
   "eslintConfig": {
     "extends": [

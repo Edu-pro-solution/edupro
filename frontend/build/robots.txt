@@ -1,3 +1,4 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Allow: /
+Disallow: /pin
+Sitemap: https://www.edupro.com.ng/sitemap.xml
